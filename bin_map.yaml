@@ -1,0 +1,12 @@
+# Item class -> bin. These 11 class names are used everywhere in the project.
+plastic_bottle: recycling
+aluminum_can: recycling
+paper: recycling
+cardboard: recycling
+food_scraps: compost
+tissue: compost
+chip_bag: landfill
+foam_cup: landfill
+battery: hazardous
+light_bulb: hazardous
+empty: none
