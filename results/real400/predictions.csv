@@ -1,0 +1,350 @@
+id,true_bin,item,v2_knows_item,debatable,clean_photo,source,v2_item,v2_conf,claude_status,claude_conf,A_bin,B_bin,A_sent,B_sent,A_seconds,B_seconds,A_cost,B_cost,C99_sent,C99_bin,C99_seconds,C99_cost,C80_sent,C80_bin,C80_seconds,C80_cost,A_ok,B_ok,C99_ok,C80_ok
+R001,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.838975,ok,92,recycling,recycling,0,1,0.00794,1.035,0,0.0001447,1,recycling,1.04294,0.0001447,0,recycling,0.00794,0,1,1,1,1
+R002,recycling,plastic_drink_bottles,1,0,0,TACO,aluminum_can,0.876035,ok,93,recycling,recycling,0,1,0.0152,0.969,0,9.5e-05,1,recycling,0.9842,9.5e-05,0,recycling,0.0152,0,1,1,1,1
+R003,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.952707,ok,93,recycling,recycling,0,1,0.00692,0.927,0,8.79e-05,1,recycling,0.93392,8.79e-05,0,recycling,0.00692,0,1,1,1,1
+R004,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.879133,ok,85,recycling,landfill,0,1,0.00697,0.895,0,0.0001254,1,landfill,0.90197,0.0001254,0,recycling,0.00697,0,1,0,0,1
+R005,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.999787,ok,95,recycling,recycling,0,1,0.01407,0.943,0,0.0001019,0,recycling,0.01407,0,0,recycling,0.01407,0,1,1,1,1
+R006,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,1.0,ok,93,recycling,recycling,0,1,0.0077,0.728,0,9.96e-05,0,recycling,0.0077,0,0,recycling,0.0077,0,1,1,1,1
+R007,recycling,plastic_drink_bottles,1,0,0,TACO,paper,0.506278,ok,85,recycling,recycling,0,1,0.01255,0.963,0,0.0001111,1,recycling,0.97555,0.0001111,1,recycling,0.97555,0.0001111,1,1,1,1
+R008,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.999989,ok,85,recycling,recycling,0,1,0.00515,0.723,0,7.17e-05,0,recycling,0.00515,0,0,recycling,0.00515,0,1,1,1,1
+R009,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,1.0,ok,96,recycling,recycling,0,1,0.02736,0.661,0,0.0001037,0,recycling,0.02736,0,0,recycling,0.02736,0,1,1,1,1
+R010,recycling,plastic_drink_bottles,1,0,0,TACO,paper,0.9005,ok,88,recycling,recycling,0,1,0.0085,1.328,0,0.0001542,1,recycling,1.3365,0.0001542,0,recycling,0.0085,0,1,1,1,1
+R011,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,0.998493,ok,80,recycling,recycling,0,1,0.00491,1.646,0,0.0001655,0,recycling,0.00491,0,0,recycling,0.00491,0,1,1,1,1
+R012,recycling,plastic_drink_bottles,1,0,0,TACO,plastic_bottle,1.0,ok,96,recycling,recycling,0,1,0.01158,0.989,0,0.0001101,0,recycling,0.01158,0,0,recycling,0.01158,0,1,1,1,1
+R013,recycling,jugs_detergent_shampoo,1,0,0,TACO,plastic_bottle,0.999084,ok,72,recycling,recycling,0,1,0.01239,1.568,0,0.0001817,0,recycling,0.01239,0,0,recycling,0.01239,0,1,1,1,1
+R014,recycling,jugs_detergent_shampoo,1,0,0,TACO,aluminum_can,0.975629,ok,62,recycling,hazardous,0,1,0.0189,1.498,0,0.0001962,1,hazardous,1.5169,0.0001962,0,recycling,0.0189,0,1,0,0,1
+R015,recycling,jugs_detergent_shampoo,1,0,0,TACO,plastic_bottle,0.911514,ok,88,recycling,recycling,0,1,0.01492,1.345,0,0.0001601,1,recycling,1.35992,0.0001601,0,recycling,0.01492,0,1,1,1,1
+R016,recycling,jugs_detergent_shampoo,1,0,0,TACO,aluminum_can,0.713235,ok,75,recycling,recycling,0,1,0.00561,1.496,0,0.0001447,1,recycling,1.50161,0.0001447,1,recycling,1.50161,0.0001447,1,1,1,1
+R017,recycling,jugs_detergent_shampoo,1,0,0,TACO,plastic_bottle,0.701788,ok,90,recycling,recycling,0,1,0.01487,1.07,0,0.0001101,1,recycling,1.08487,0.0001101,1,recycling,1.08487,0.0001101,1,1,1,1
+R018,recycling,jugs_detergent_shampoo,1,0,0,TACO,plastic_bottle,0.486463,ok,90,recycling,recycling,0,1,0.01642,0.592,0,0.0001134,1,recycling,0.60842,0.0001134,1,recycling,0.60842,0.0001134,1,1,1,1
+R019,recycling,jugs_detergent_shampoo,1,0,1,TACO,light_bulb,0.901643,ok,80,hazardous,recycling,0,1,0.01364,1.637,0,0.0001875,1,recycling,1.65064,0.0001875,0,hazardous,0.01364,0,0,1,1,0
+R020,recycling,jugs_detergent_shampoo,1,0,0,TACO,plastic_bottle,0.499317,ok,90,recycling,recycling,0,1,0.01334,2.763,0,0.0001009,1,recycling,2.77634,0.0001009,1,recycling,2.77634,0.0001009,1,1,1,1
+R021,recycling,aluminum_drink_cans,1,0,0,TACO,aluminum_can,0.999916,ok,96,recycling,recycling,0,1,0.01027,0.559,0,0.0001088,0,recycling,0.01027,0,0,recycling,0.01027,0,1,1,1,1
+R022,recycling,aluminum_drink_cans,1,0,0,TACO,aluminum_can,0.583497,ok,96,recycling,recycling,0,1,0.00616,0.715,0,8.88e-05,1,recycling,0.72116,8.88e-05,1,recycling,0.72116,8.88e-05,1,1,1,1
+R023,recycling,aluminum_drink_cans,1,0,0,TACO,cardboard,0.914512,ok,80,recycling,recycling,0,1,0.00509,1.438,0,0.0001365,1,recycling,1.44309,0.0001365,0,recycling,0.00509,0,1,1,1,1
+R024,recycling,aluminum_drink_cans,1,0,0,TACO,aluminum_can,0.552668,ok,96,recycling,recycling,0,1,0.01345,0.642,0,0.0001065,1,recycling,0.65545,0.0001065,1,recycling,0.65545,0.0001065,1,1,1,1
+R025,recycling,aluminum_drink_cans,1,0,0,TACO,aluminum_can,0.962189,ok,96,recycling,recycling,0,1,0.01563,0.719,0,0.0001088,1,recycling,0.73463,0.0001088,0,recycling,0.01563,0,1,1,1,1
+R026,recycling,aluminum_drink_cans,1,0,0,TACO,chip_bag,0.836118,ok,93,landfill,landfill,0,1,0.00473,1.049,0,0.0001228,1,landfill,1.05373,0.0001228,0,landfill,0.00473,0,0,0,0,0
+R027,recycling,aluminum_drink_cans,1,0,0,TACO,battery,0.602132,ok,72,hazardous,landfill,0,1,0.00969,0.986,0,0.0001483,1,landfill,0.99569,0.0001483,1,landfill,0.99569,0.0001483,0,0,0,0
+R028,recycling,aluminum_drink_cans,1,0,1,TACO,aluminum_can,0.876634,ok,97,recycling,recycling,0,1,0.01263,0.873,0,0.0001065,1,recycling,0.88563,0.0001065,0,recycling,0.01263,0,1,1,1,1
+R029,recycling,aluminum_drink_cans,1,0,0,TACO,food_scraps,0.764021,ok,60,compost,landfill,0,1,0.01137,2.274,0,0.0001879,1,landfill,2.28537,0.0001879,1,landfill,2.28537,0.0001879,0,0,0,0
+R030,recycling,aluminum_drink_cans,1,0,0,TACO,aluminum_can,0.903979,ok,82,recycling,landfill,0,1,0.00525,1.025,0,0.0001263,1,landfill,1.03025,0.0001263,0,recycling,0.00525,0,1,0,0,1
+R031,recycling,steel_food_cans,1,0,0,TACO,aluminum_can,0.998762,ok,55,recycling,recycling,0,1,0.00472,2.107,0,0.0001991,0,recycling,0.00472,0,0,recycling,0.00472,0,1,1,1,1
+R032,recycling,steel_food_cans,1,0,0,TACO,aluminum_can,0.999668,ok,85,recycling,recycling,0,1,0.00694,1.632,0,0.0001681,0,recycling,0.00694,0,0,recycling,0.00694,0,1,1,1,1
+R033,recycling,steel_food_cans,1,0,0,TACO,aluminum_can,0.999962,ok,95,recycling,recycling,0,1,0.00857,1.057,0,0.0001147,0,recycling,0.00857,0,0,recycling,0.00857,0,1,1,1,1
+R034,recycling,steel_food_cans,1,0,0,TACO,aluminum_can,0.998104,ok,72,recycling,recycling,0,1,0.00533,1.329,0,0.0001608,0,recycling,0.00533,0,0,recycling,0.00533,0,1,1,1,1
+R035,recycling,newspaper_magazines_mail,1,0,0,RealWaste,paper,0.994962,ok,72,recycling,landfill,0,1,0.00699,1.092,0,0.0001507,0,recycling,0.00699,0,0,recycling,0.00699,0,1,0,1,1
+R036,recycling,newspaper_magazines_mail,1,0,0,RealWaste,paper,0.578419,ok,55,recycling,recycling,0,1,0.00741,2.046,0,0.0002667,1,recycling,2.05341,0.0002667,1,recycling,2.05341,0.0002667,1,1,1,1
+R037,recycling,newspaper_magazines_mail,1,0,0,RealWaste,paper,0.989092,ok,90,recycling,recycling,0,1,0.00686,1.26,0,0.0001532,1,recycling,1.26686,0.0001532,0,recycling,0.00686,0,1,1,1,1
+R038,recycling,newspaper_magazines_mail,1,0,0,RealWaste,paper,0.944652,ok,60,recycling,recycling,0,1,0.00713,2.217,0,0.0002552,1,recycling,2.22413,0.0002552,0,recycling,0.00713,0,1,1,1,1
+R039,recycling,newspaper_magazines_mail,1,0,0,RealWaste,paper,0.999802,ok,88,recycling,recycling,0,1,0.00719,0.906,0,0.0001417,0,recycling,0.00719,0,0,recycling,0.00719,0,1,1,1,1
+R040,recycling,newspaper_magazines_mail,1,0,0,RealWaste,chip_bag,0.826536,ok,55,landfill,landfill,0,1,0.00688,1.955,0,0.0002082,1,landfill,1.96188,0.0002082,0,landfill,0.00688,0,0,0,0,0
+R041,recycling,cardboard_boxes,1,0,0,TACO,food_scraps,0.996789,ok,55,compost,landfill,0,1,0.01265,1.942,0,0.0001996,0,compost,0.01265,0,0,compost,0.01265,0,0,0,0,0
+R042,recycling,cardboard_boxes,1,0,0,RealWaste,aluminum_can,0.98416,ok,72,recycling,recycling,0,1,0.00827,1.997,0,0.0002197,1,recycling,2.00527,0.0002197,0,recycling,0.00827,0,1,1,1,1
+R043,recycling,cardboard_boxes,1,0,0,RealWaste,paper,0.831547,ok,93,recycling,recycling,0,1,0.00684,1.017,0,0.0001002,1,recycling,1.02384,0.0001002,0,recycling,0.00684,0,1,1,1,1
+R044,recycling,cardboard_boxes,1,0,0,RealWaste,paper,0.941909,ok,90,recycling,recycling,0,1,0.00745,0.596,0,0.0001002,1,recycling,0.60345,0.0001002,0,recycling,0.00745,0,1,1,1,1
+R045,recycling,cardboard_boxes,1,0,0,RealWaste,cardboard,1.0,ok,97,recycling,recycling,0,1,0.00828,0.754,0,0.0001012,0,recycling,0.00828,0,0,recycling,0.00828,0,1,1,1,1
+R046,recycling,cardboard_boxes,1,0,0,RealWaste,paper,0.746776,ok,60,recycling,recycling,0,1,0.00797,1.93,0,0.0002312,1,recycling,1.93797,0.0002312,1,recycling,1.93797,0.0002312,1,1,1,1
+R047,recycling,glass_bottles,0,0,0,TACO,aluminum_can,0.725213,ok,96,recycling,recycling,0,1,0.0117,0.73,0,9.63e-05,1,recycling,0.7417,9.63e-05,1,recycling,0.7417,9.63e-05,1,1,1,1
+R048,recycling,glass_bottles,0,0,0,TACO,food_scraps,0.786051,ok,95,compost,recycling,0,1,0.01456,0.634,0,0.0001101,1,recycling,0.64856,0.0001101,1,recycling,0.64856,0.0001101,0,1,1,1
+R049,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.998779,ok,92,recycling,recycling,0,1,0.00501,0.828,0,0.0001029,0,recycling,0.00501,0,0,recycling,0.00501,0,1,1,1,1
+R050,recycling,glass_bottles,0,0,0,TACO,battery,0.969694,ok,95,hazardous,recycling,0,1,0.01176,0.575,0,9.4e-05,1,recycling,0.58676,9.4e-05,0,hazardous,0.01176,0,0,1,1,0
+R051,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.971807,ok,88,recycling,recycling,0,1,0.00517,1.422,0,0.0001211,1,recycling,1.42717,0.0001211,0,recycling,0.00517,0,1,1,1,1
+R052,recycling,glass_bottles,0,0,0,TACO,battery,0.652094,ok,95,hazardous,recycling,0,1,0.01331,0.898,0,0.0001065,1,recycling,0.91131,0.0001065,1,recycling,0.91131,0.0001065,0,1,1,1
+R053,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.88667,ok,93,recycling,recycling,0,1,0.0086,0.668,0,9.73e-05,1,recycling,0.6766,9.73e-05,0,recycling,0.0086,0,1,1,1,1
+R055,recycling,glass_bottles,0,0,1,TACO,plastic_bottle,0.996086,ok,92,recycling,recycling,0,1,0.01193,0.717,0,9.86e-05,0,recycling,0.01193,0,0,recycling,0.01193,0,1,1,1,1
+R056,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.999985,ok,93,recycling,recycling,0,1,0.00812,0.713,0,9.03e-05,0,recycling,0.00812,0,0,recycling,0.00812,0,1,1,1,1
+R057,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.999328,ok,96,recycling,recycling,0,1,0.00934,0.829,0,9.4e-05,0,recycling,0.00934,0,0,recycling,0.00934,0,1,1,1,1
+R058,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,1.0,ok,80,recycling,recycling,0,1,0.00924,0.825,0,0.0001032,0,recycling,0.00924,0,0,recycling,0.00924,0,1,1,1,1
+R059,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.67972,ok,93,recycling,recycling,0,1,0.00513,0.693,0,7.23e-05,1,recycling,0.69813,7.23e-05,1,recycling,0.69813,7.23e-05,1,1,1,1
+R060,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.866021,ok,96,recycling,recycling,0,1,0.01182,0.521,0,9.63e-05,1,recycling,0.53282,9.63e-05,0,recycling,0.01182,0,1,1,1,1
+R061,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.998273,ok,93,recycling,recycling,0,1,0.01275,1.056,0,0.0001199,0,recycling,0.01275,0,0,recycling,0.01275,0,1,1,1,1
+R062,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.597349,ok,96,recycling,recycling,0,1,0.00775,0.501,0,9.73e-05,1,recycling,0.50875,9.73e-05,1,recycling,0.50875,9.73e-05,1,1,1,1
+R063,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.834658,ok,90,recycling,recycling,0,1,0.00574,0.612,0,8.51e-05,1,recycling,0.61774,8.51e-05,0,recycling,0.00574,0,1,1,1,1
+R064,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.998109,ok,96,recycling,recycling,0,1,0.00489,2.927,0,7.94e-05,0,recycling,0.00489,0,0,recycling,0.00489,0,1,1,1,1
+R065,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.459393,ok,90,recycling,recycling,0,1,0.01405,0.576,0,0.0001078,1,recycling,0.59005,0.0001078,1,recycling,0.59005,0.0001078,1,1,1,1
+R066,recycling,glass_bottles,0,0,0,TACO,plastic_bottle,0.853901,ok,96,recycling,recycling,0,1,0.00688,0.684,0,7.95e-05,1,recycling,0.69088,7.95e-05,0,recycling,0.00688,0,1,1,1,1
+R067,recycling,glass_jars,0,0,1,Web (Wikimedia Commons),plastic_bottle,0.989931,ok,97,recycling,recycling,0,1,0.0163,0.681,0,0.0001055,1,recycling,0.6973,0.0001055,0,recycling,0.0163,0,1,1,1,1
+R068,recycling,glass_jars,0,0,1,Web (Wikimedia Commons),aluminum_can,0.901783,ok,96,recycling,recycling,0,1,0.02373,1.233,0,0.0001055,1,recycling,1.25673,0.0001055,0,recycling,0.02373,0,1,1,1,1
+R069,recycling,glass_jars,0,0,1,Web (Wikimedia Commons),aluminum_can,0.661488,ok,93,recycling,recycling,0,1,0.01722,0.633,0,0.000118,1,recycling,0.65022,0.000118,1,recycling,0.65022,0.000118,1,1,1,1
+R070,recycling,glass_jars,0,0,1,Web (Wikimedia Commons),aluminum_can,0.917738,ok,96,recycling,recycling,0,1,0.0123,0.823,0,0.0001019,1,recycling,0.8353,0.0001019,0,recycling,0.0123,0,1,1,1,1
+R071,recycling,glass_jars,0,0,1,Web (Wikimedia Commons),plastic_bottle,0.950545,ok,88,recycling,recycling,0,1,0.02067,1.114,0,0.000137,1,recycling,1.13467,0.000137,0,recycling,0.02067,0,1,1,1,1
+R072,recycling,plastic_food_tubs,0,1,0,TACO,paper,0.849197,ok,55,recycling,landfill,0,1,0.00631,1.269,0,0.0001526,1,landfill,1.27531,0.0001526,0,recycling,0.00631,0,1,0,0,1
+R073,recycling,plastic_food_tubs,0,1,0,TACO,food_scraps,0.919465,ok,55,compost,landfill,0,1,0.01324,1.822,0,0.0002389,1,landfill,1.83524,0.0002389,0,compost,0.01324,0,0,0,0,0
+R074,recycling,plastic_food_tubs,0,1,0,TACO,plastic_bottle,0.576606,ok,70,recycling,recycling,0,1,0.01029,1.487,0,0.0001907,1,recycling,1.49729,0.0001907,1,recycling,1.49729,0.0001907,1,1,1,1
+R075,recycling,plastic_food_tubs,0,1,1,TACO,plastic_bottle,0.992157,ok,80,recycling,recycling,0,1,0.00826,0.661,0,0.0001078,0,recycling,0.00826,0,0,recycling,0.00826,0,1,1,1,1
+R076,recycling,plastic_food_tubs,0,1,0,TACO,plastic_bottle,0.985886,ok,55,recycling,recycling,0,1,0.00504,1.55,0,0.0001964,1,recycling,1.55504,0.0001964,0,recycling,0.00504,0,1,1,1,1
+R077,recycling,plastic_food_tubs,0,1,0,TACO,plastic_bottle,0.962799,ok,60,recycling,recycling,0,1,0.01065,1.492,0,0.0002307,1,recycling,1.50265,0.0002307,0,recycling,0.01065,0,1,1,1,1
+R078,recycling,plastic_food_tubs,0,1,0,TACO,food_scraps,0.879632,ok,70,compost,recycling,0,1,0.00686,1.285,0,0.0001652,1,recycling,1.29186,0.0001652,0,compost,0.00686,0,0,1,1,0
+R080,recycling,plastic_food_tubs,0,1,0,TACO,chip_bag,0.934394,ok,55,landfill,recycling,0,1,0.00458,1.815,0,0.0001776,1,recycling,1.81958,0.0001776,0,landfill,0.00458,0,0,1,1,0
+R081,recycling,plastic_food_tubs,0,1,0,TACO,chip_bag,0.917111,ok,72,landfill,landfill,0,1,0.0095,1.642,0,0.0001975,1,landfill,1.6515,0.0001975,0,landfill,0.0095,0,0,0,0,0
+R082,recycling,plastic_food_tubs,0,1,0,TACO,plastic_bottle,0.999905,ok,75,recycling,recycling,0,1,0.01055,1.396,0,0.0001666,0,recycling,0.01055,0,0,recycling,0.01055,0,1,1,1,1
+R083,recycling,plastic_food_tubs,0,1,0,TACO,paper,0.981716,ok,82,recycling,recycling,0,1,0.0123,1.145,0,0.000161,1,recycling,1.1573,0.000161,0,recycling,0.0123,0,1,1,1,1
+R084,recycling,plastic_food_tubs,0,1,0,TACO,plastic_bottle,0.974131,ok,60,recycling,recycling,0,1,0.00949,1.479,0,0.0001803,1,recycling,1.48849,0.0001803,0,recycling,0.00949,0,1,1,1,1
+R085,recycling,plastic_food_tubs,0,1,0,TACO,paper,0.919208,ok,62,recycling,landfill,0,1,0.00976,1.985,0,0.0001699,1,landfill,1.99476,0.0001699,0,recycling,0.00976,0,1,0,0,1
+R086,recycling,plastic_food_tubs,0,1,0,TACO,food_scraps,0.62664,ok,55,compost,recycling,0,1,0.00847,1.899,0,0.000255,1,recycling,1.90747,0.000255,1,recycling,1.90747,0.000255,0,1,1,1
+C001,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.99955,ok,97,compost,compost,0,1,0.00658,0.674,0,9.97e-05,0,compost,0.00658,0,0,compost,0.00658,0,1,1,1,1
+C002,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.999793,ok,90,compost,compost,0,1,0.0063,0.918,0,9.97e-05,0,compost,0.0063,0,0,compost,0.0063,0,1,1,1,1
+C003,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,1.0,ok,93,compost,compost,0,1,0.00628,0.658,0,0.0001007,0,compost,0.00628,0,0,compost,0.00628,0,1,1,1,1
+C004,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.998769,ok,95,compost,compost,0,1,0.00621,1.16,0,0.0001007,0,compost,0.00621,0,0,compost,0.00621,0,1,1,1,1
+C005,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.999601,ok,75,compost,landfill,0,1,0.0072,1.595,0,0.0001687,0,compost,0.0072,0,0,compost,0.0072,0,1,0,1,1
+C006,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.916948,ok,85,compost,compost,0,1,0.00698,1.102,0,0.0001397,1,compost,1.10898,0.0001397,0,compost,0.00698,0,1,1,1,1
+C007,compost,fruit_veg_peels,1,0,0,RealWaste,food_scraps,0.999952,ok,96,compost,compost,0,1,0.00758,0.818,0,0.0001007,0,compost,0.00758,0,0,compost,0.00758,0,1,1,1,1
+C008,compost,fruit_veg_peels,1,0,0,RealWaste,chip_bag,0.832421,ok,88,landfill,compost,0,1,0.00744,1.1,0,0.0001382,1,compost,1.10744,0.0001382,0,landfill,0.00744,0,0,1,1,0
+C009,compost,fruit_veg_peels,1,0,1,Web (Wikimedia Commons),food_scraps,0.999978,ok,97,compost,compost,0,1,0.01404,0.649,0,0.000106,0,compost,0.01404,0,0,compost,0.01404,0,1,1,1,1
+C010,compost,fruit_veg_peels,1,0,0,Web (Wikimedia Commons),light_bulb,0.991423,ok,97,hazardous,compost,0,1,0.0129,1.15,0,0.0001014,0,hazardous,0.0129,0,0,hazardous,0.0129,0,0,1,0,0
+C011,compost,fruit_veg_peels,1,0,0,Web (Wikimedia Commons),battery,0.510596,ok,96,hazardous,compost,0,1,0.01398,0.94,0,0.000106,1,compost,0.95398,0.000106,1,compost,0.95398,0.000106,0,1,1,1
+C012,compost,fruit_veg_peels,1,0,0,Web (Wikimedia Commons),food_scraps,1.0,ok,97,compost,compost,0,1,0.01221,0.829,0,0.000105,0,compost,0.01221,0,0,compost,0.01221,0,1,1,1,1
+C013,compost,fruit_veg_peels,1,0,0,Web (Wikimedia Commons),food_scraps,0.999929,ok,97,compost,compost,0,1,0.01256,0.827,0,0.0001004,0,compost,0.01256,0,0,compost,0.01256,0,1,1,1,1
+C014,compost,fruit_veg_peels,1,0,0,Web (Wikimedia Commons),food_scraps,0.997994,ok,96,compost,compost,0,1,0.01223,0.692,0,0.000106,0,compost,0.01223,0,0,compost,0.01223,0,1,1,1,1
+C015,compost,eggshells,1,0,1,Web (Wikimedia Commons),food_scraps,0.999998,ok,93,compost,compost,0,1,0.00991,0.551,0,0.0001004,0,compost,0.00991,0,0,compost,0.00991,0,1,1,1,1
+C018,compost,eggshells,1,0,0,Web (Wikimedia Commons),food_scraps,0.987806,ok,90,compost,compost,0,1,0.02141,1.849,0,0.000106,1,compost,1.87041,0.000106,0,compost,0.02141,0,1,1,1,1
+C019,compost,eggshells,1,0,1,Web (Wikimedia Commons),food_scraps,1.0,ok,93,compost,compost,0,1,0.01052,0.639,0,0.0001004,0,compost,0.01052,0,0,compost,0.01052,0,1,1,1,1
+C020,compost,eggshells,1,0,1,Web (Wikimedia Commons),food_scraps,0.999979,ok,88,compost,compost,0,1,0.01235,0.625,0,0.000106,0,compost,0.01235,0,0,compost,0.01235,0,1,1,1,1
+C021,compost,eggshells,1,0,1,Web (Wikimedia Commons),food_scraps,1.0,ok,96,compost,compost,0,1,0.01334,0.752,0,0.000105,0,compost,0.01334,0,0,compost,0.01334,0,1,1,1,1
+C022,compost,eggshells,1,0,0,Web (Wikimedia Commons),food_scraps,0.992543,ok,90,compost,compost,0,1,0.01403,1.111,0,0.000106,0,compost,0.01403,0,0,compost,0.01403,0,1,1,1,1
+C023,compost,eggshells,1,0,1,Web (Wikimedia Commons),food_scraps,0.985826,ok,93,compost,compost,0,1,0.01116,0.509,0,0.0001004,1,compost,0.52016,0.0001004,0,compost,0.01116,0,1,1,1,1
+C025,compost,coffee_grounds,1,0,1,Web (Wikimedia Commons),food_scraps,1.0,ok,90,compost,compost,0,1,0.01055,2.86,0,0.0001374,0,compost,0.01055,0,0,compost,0.01055,0,1,1,1,1
+C026,compost,coffee_grounds,1,0,1,Web (Wikimedia Commons),food_scraps,0.999996,ok,95,compost,compost,0,1,0.01182,0.959,0,0.0001014,0,compost,0.01182,0,0,compost,0.01182,0,1,1,1,1
+C027,compost,coffee_grounds,1,0,0,Web (Wikimedia Commons),food_scraps,0.995876,ok,82,compost,compost,0,1,0.01327,1.568,0,0.0001695,0,compost,0.01327,0,0,compost,0.01327,0,1,1,1,1
+C028,compost,coffee_grounds,1,0,1,Web (Wikimedia Commons),food_scraps,1.0,ok,96,compost,compost,0,1,0.01318,0.638,0,0.000105,0,compost,0.01318,0,0,compost,0.01318,0,1,1,1,1
+C029,compost,coffee_grounds,1,0,1,Web (Wikimedia Commons),food_scraps,0.999999,ok,60,compost,compost,0,1,0.01205,1.913,0,0.0001965,0,compost,0.01205,0,0,compost,0.01205,0,1,1,1,1
+C031,compost,coffee_grounds,1,0,1,Web (Wikimedia Commons),food_scraps,0.998802,ok,93,compost,compost,0,1,0.0112,0.729,0,0.0001073,0,compost,0.0112,0,0,compost,0.0112,0,1,1,1,1
+C033,compost,leftovers,1,1,0,RealWaste,food_scraps,0.999065,ok,93,compost,compost,0,1,0.00732,1.396,0,0.0001377,0,compost,0.00732,0,0,compost,0.00732,0,1,1,1,1
+C034,compost,leftovers,1,1,0,RealWaste,food_scraps,0.999669,ok,96,compost,compost,0,1,0.00754,0.616,0,0.0001007,0,compost,0.00754,0,0,compost,0.00754,0,1,1,1,1
+C035,compost,leftovers,1,1,0,RealWaste,food_scraps,0.999253,ok,97,compost,compost,0,1,0.00625,1.068,0,0.0001007,0,compost,0.00625,0,0,compost,0.00625,0,1,1,1,1
+C036,compost,leftovers,1,1,0,RealWaste,paper,0.816789,ok,88,recycling,compost,0,1,0.00725,1.255,0,0.0001472,1,compost,1.26225,0.0001472,0,recycling,0.00725,0,0,1,1,0
+C037,compost,leftovers,1,1,0,RealWaste,cardboard,0.610064,ok,93,recycling,compost,0,1,0.0069,0.972,0,0.0001337,1,compost,0.9789,0.0001337,1,compost,0.9789,0.0001337,0,1,1,1
+C038,compost,leftovers,1,1,1,Web (Wikimedia Commons),food_scraps,0.995503,ok,90,compost,compost,0,1,0.01155,0.577,0,0.000105,0,compost,0.01155,0,0,compost,0.01155,0,1,1,1,1
+C039,compost,leftovers,1,1,0,Web (Wikimedia Commons),food_scraps,0.999013,ok,93,compost,compost,0,1,0.00941,0.904,0,0.0001106,0,compost,0.00941,0,0,compost,0.00941,0,1,1,1,1
+C040,compost,leftovers,1,1,0,Web (Wikimedia Commons),food_scraps,0.811982,ok,85,compost,compost,0,1,0.0115,1.096,0,0.0001569,1,compost,1.1075,0.0001569,0,compost,0.0115,0,1,1,1,1
+C041,compost,napkins_tissues,1,1,0,TACO,paper,0.62311,ok,45,recycling,compost,0,1,0.00797,1.403,0,0.000189,1,compost,1.41097,0.000189,1,compost,1.41097,0.000189,0,1,1,1
+C042,compost,napkins_tissues,1,1,0,TACO,paper,0.660685,ok,50,recycling,landfill,0,1,0.01075,1.476,0,0.000187,1,landfill,1.48675,0.000187,1,landfill,1.48675,0.000187,0,0,0,0
+C043,compost,napkins_tissues,1,1,0,TACO,tissue,0.998701,ok,45,compost,landfill,0,1,0.00473,1.154,0,0.0001492,0,compost,0.00473,0,0,compost,0.00473,0,1,0,1,1
+C044,compost,napkins_tissues,1,1,0,TACO,cardboard,0.976921,ok,72,recycling,compost,0,1,0.00582,1.316,0,0.000125,1,compost,1.32182,0.000125,0,recycling,0.00582,0,0,1,1,0
+C045,compost,napkins_tissues,1,1,0,TACO,tissue,0.715014,ok,72,compost,compost,0,1,0.00906,1.175,0,0.0001505,1,compost,1.18406,0.0001505,1,compost,1.18406,0.0001505,1,1,1,1
+C050,compost,napkins_tissues,1,1,0,TACO,tissue,0.84235,ok,62,compost,landfill,0,1,0.01151,1.29,0,0.0001744,1,landfill,1.30151,0.0001744,0,compost,0.01151,0,1,0,0,1
+C052,compost,tea_bags,0,1,0,Web (Wikimedia Commons),aluminum_can,0.999547,ok,55,recycling,landfill,0,1,0.02098,2.127,0,0.0002215,0,recycling,0.02098,0,0,recycling,0.02098,0,0,0,0,0
+C053,compost,tea_bags,0,1,0,Web (Wikimedia Commons),food_scraps,0.592578,ok,70,compost,compost,0,1,0.01438,1.478,0,0.0001705,1,compost,1.49238,0.0001705,1,compost,1.49238,0.0001705,1,1,1,1
+C055,compost,tea_bags,0,1,1,Web (Wikimedia Commons),paper,0.985597,ok,72,recycling,compost,0,1,0.01326,1.674,0,0.0001849,1,compost,1.68726,0.0001849,0,recycling,0.01326,0,0,1,1,0
+C057,compost,tea_bags,0,1,1,Web (Wikimedia Commons),food_scraps,0.987102,ok,60,compost,compost,0,1,0.02272,1.652,0,0.000183,1,compost,1.67472,0.000183,0,compost,0.02272,0,1,1,1,1
+C058,compost,tea_bags,0,1,0,Web (Wikimedia Commons),food_scraps,0.440241,ok,72,compost,compost,0,1,0.02248,1.731,0,0.0001905,1,compost,1.75348,0.0001905,1,compost,1.75348,0.0001905,1,1,1,1
+C059,compost,tea_bags,0,1,1,Web (Wikimedia Commons),food_scraps,0.94308,ok,72,compost,compost,0,1,0.01335,1.336,0,0.0001745,1,compost,1.34935,0.0001745,0,compost,0.01335,0,1,1,1,1
+C060,compost,tea_bags,0,1,1,Web (Wikimedia Commons),food_scraps,0.946669,ok,85,compost,compost,0,1,0.01312,0.855,0,0.000105,1,compost,0.86812,0.000105,0,compost,0.01312,0,1,1,1,1
+C061,compost,tea_bags,0,1,1,Web (Wikimedia Commons),tissue,0.593409,ok,72,compost,compost,0,1,0.02117,1.605,0,0.000185,1,compost,1.62617,0.000185,1,compost,1.62617,0.000185,1,1,1,1
+C062,compost,tea_bags,0,1,1,Web (Wikimedia Commons),food_scraps,0.932562,ok,82,compost,compost,0,1,0.01117,1.357,0,0.000156,1,compost,1.36817,0.000156,0,compost,0.01117,0,1,1,1,1
+C063,compost,coffee_filters,0,0,1,Web (Wikimedia Commons),food_scraps,0.999842,ok,88,compost,compost,0,1,0.02624,2.153,0,0.00014,0,compost,0.02624,0,0,compost,0.02624,0,1,1,1,1
+C064,compost,coffee_filters,0,0,0,Web (Wikimedia Commons),food_scraps,0.930461,ok,90,compost,compost,0,1,0.01644,2.173,0,0.000134,1,compost,2.18944,0.000134,0,compost,0.01644,0,1,1,1,1
+C065,compost,coffee_filters,0,0,1,Web (Wikimedia Commons),paper,0.993427,ok,88,recycling,compost,0,1,0.01466,1.147,0,0.0001535,0,recycling,0.01466,0,0,recycling,0.01466,0,0,1,0,0
+C066,compost,coffee_filters,0,0,1,Web (Wikimedia Commons),food_scraps,0.980947,ok,72,compost,compost,0,1,0.01321,1.543,0,0.000203,1,compost,1.55621,0.000203,0,compost,0.01321,0,1,1,1,1
+C067,compost,coffee_filters,0,0,1,Web (Wikimedia Commons),food_scraps,0.988004,ok,93,compost,compost,0,1,0.01242,0.54,0,0.000105,1,compost,0.55242,0.000105,0,compost,0.01242,0,1,1,1,1
+C068,compost,coffee_filters,0,0,1,Web (Wikimedia Commons),cardboard,0.946753,ok,82,recycling,compost,0,1,0.00882,1.079,0,0.000142,1,compost,1.08782,0.000142,0,recycling,0.00882,0,0,1,1,0
+C069,compost,dead_leaves,0,0,0,RealWaste,food_scraps,0.986726,ok,96,compost,compost,0,1,0.00761,0.998,0,9.97e-05,1,compost,1.00561,9.97e-05,0,compost,0.00761,0,1,1,1,1
+C070,compost,dead_leaves,0,0,0,RealWaste,food_scraps,0.997883,ok,96,compost,compost,0,1,0.00794,1.021,0,9.97e-05,0,compost,0.00794,0,0,compost,0.00794,0,1,1,1,1
+C071,compost,dead_leaves,0,0,0,RealWaste,cardboard,0.565039,ok,97,recycling,compost,0,1,0.00793,0.583,0,9.97e-05,1,compost,0.59093,9.97e-05,1,compost,0.59093,9.97e-05,0,1,1,1
+C072,compost,dead_leaves,0,0,0,RealWaste,food_scraps,0.851718,ok,93,compost,compost,0,1,0.008,0.62,0,9.97e-05,1,compost,0.628,9.97e-05,0,compost,0.008,0,1,1,1,1
+C073,compost,dead_leaves,0,0,0,RealWaste,food_scraps,0.74894,ok,96,compost,compost,0,1,0.00784,0.742,0,9.97e-05,1,compost,0.74984,9.97e-05,1,compost,0.74984,9.97e-05,1,1,1,1
+C074,compost,dead_leaves,0,0,0,RealWaste,food_scraps,0.994987,ok,93,compost,compost,0,1,0.00786,0.555,0,9.97e-05,0,compost,0.00786,0,0,compost,0.00786,0,1,1,1,1
+C075,compost,dead_leaves,0,0,0,Web (Wikimedia Commons),tissue,0.814168,ok,97,compost,compost,0,1,0.02259,0.97,0,0.000106,1,compost,0.99259,0.000106,0,compost,0.02259,0,1,1,1,1
+C076,compost,dead_leaves,0,0,0,Web (Wikimedia Commons),food_scraps,0.999795,ok,93,compost,compost,0,1,0.01362,0.864,0,0.0001297,0,compost,0.01362,0,0,compost,0.01362,0,1,1,1,1
+C077,compost,dead_leaves,0,0,0,Web (Wikimedia Commons),paper,0.510466,ok,96,recycling,compost,0,1,0.00981,0.949,0,0.0001014,1,compost,0.95881,0.0001014,1,compost,0.95881,0.0001014,0,1,1,1
+C078,compost,dead_leaves,0,0,0,Web (Wikimedia Commons),food_scraps,0.995599,ok,97,compost,compost,0,1,0.01026,1.261,0,0.0001014,0,compost,0.01026,0,0,compost,0.01026,0,1,1,1,1
+C079,compost,grass_clippings,0,0,0,RealWaste,food_scraps,0.976058,ok,96,compost,compost,0,1,0.00777,0.509,0,9.97e-05,1,compost,0.51677,9.97e-05,0,compost,0.00777,0,1,1,1,1
+C080,compost,grass_clippings,0,0,0,RealWaste,paper,0.642503,ok,93,recycling,compost,0,1,0.00761,1.157,0,0.0001007,1,compost,1.16461,0.0001007,1,compost,1.16461,0.0001007,0,1,1,1
+C081,compost,grass_clippings,0,0,0,RealWaste,food_scraps,0.95893,ok,97,compost,compost,0,1,0.00818,1.747,0,0.0001007,1,compost,1.75518,0.0001007,0,compost,0.00818,0,1,1,1,1
+C082,compost,grass_clippings,0,0,0,RealWaste,tissue,0.514712,ok,93,compost,compost,0,1,0.00766,0.592,0,9.97e-05,1,compost,0.59966,9.97e-05,1,compost,0.59966,9.97e-05,1,1,1,1
+C083,compost,grass_clippings,0,0,0,RealWaste,food_scraps,0.914253,ok,96,compost,compost,0,1,0.00837,0.891,0,9.97e-05,1,compost,0.89937,9.97e-05,0,compost,0.00837,0,1,1,1,1
+C084,compost,grass_clippings,0,0,0,RealWaste,food_scraps,0.841059,ok,96,compost,compost,0,1,0.00788,0.599,0,0.0001007,1,compost,0.60688,0.0001007,0,compost,0.00788,0,1,1,1,1
+C085,compost,twigs,0,0,0,RealWaste,food_scraps,0.75619,ok,93,compost,compost,0,1,0.00751,0.893,0,9.97e-05,1,compost,0.90051,9.97e-05,1,compost,0.90051,9.97e-05,1,1,1,1
+C086,compost,twigs,0,0,0,RealWaste,food_scraps,0.867374,ok,60,compost,recycling,0,1,0.00751,1.614,0,0.0001792,1,recycling,1.62151,0.0001792,0,compost,0.00751,0,1,0,0,1
+C087,compost,twigs,0,0,0,RealWaste,paper,0.824348,ok,95,recycling,compost,0,1,0.00799,0.845,0,0.0001007,1,compost,0.85299,0.0001007,0,recycling,0.00799,0,0,1,1,0
+C088,compost,twigs,0,0,0,RealWaste,chip_bag,0.764183,ok,90,landfill,compost,0,1,0.00737,0.777,0,9.97e-05,1,compost,0.78437,9.97e-05,1,compost,0.78437,9.97e-05,0,1,1,1
+C089,compost,twigs,0,0,0,RealWaste,food_scraps,0.977713,ok,95,compost,compost,0,1,0.00753,0.664,0,9.97e-05,1,compost,0.67153,9.97e-05,0,compost,0.00753,0,1,1,1,1
+C090,compost,twigs,0,0,0,RealWaste,food_scraps,0.99551,ok,90,compost,compost,0,1,0.00769,1.129,0,9.97e-05,0,compost,0.00769,0,0,compost,0.00769,0,1,1,1,1
+C091,compost,wilted_flowers,0,0,0,RealWaste,paper,0.483419,ok,96,recycling,compost,0,1,0.00741,0.679,0,0.0001007,1,compost,0.68641,0.0001007,1,compost,0.68641,0.0001007,0,1,1,1
+C092,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.989064,ok,96,compost,compost,0,1,0.00689,0.94,0,9.97e-05,1,compost,0.94689,9.97e-05,0,compost,0.00689,0,1,1,1,1
+C093,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.976333,ok,96,compost,compost,0,1,0.00658,0.989,0,9.97e-05,1,compost,0.99558,9.97e-05,0,compost,0.00658,0,1,1,1,1
+C094,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.993226,ok,95,compost,compost,0,1,0.00675,0.715,0,0.0001007,0,compost,0.00675,0,0,compost,0.00675,0,1,1,1,1
+C095,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.998561,ok,96,compost,compost,0,1,0.00693,0.667,0,0.0001007,0,compost,0.00693,0,0,compost,0.00693,0,1,1,1,1
+C096,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.909311,ok,95,compost,compost,0,1,0.00653,0.636,0,0.0001007,1,compost,0.64253,0.0001007,0,compost,0.00653,0,1,1,1,1
+C097,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.978356,ok,93,compost,compost,0,1,0.00692,0.748,0,9.97e-05,1,compost,0.75492,9.97e-05,0,compost,0.00692,0,1,1,1,1
+C098,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.999269,ok,93,compost,compost,0,1,0.00798,0.708,0,0.0001007,0,compost,0.00798,0,0,compost,0.00798,0,1,1,1,1
+C099,compost,wilted_flowers,0,0,0,RealWaste,food_scraps,0.58524,ok,96,compost,compost,0,1,0.00821,0.847,0,9.97e-05,1,compost,0.85521,9.97e-05,1,compost,0.85521,9.97e-05,1,1,1,1
+C100,compost,wilted_flowers,0,0,0,Web (Wikimedia Commons),food_scraps,0.992136,ok,96,compost,compost,0,1,0.01495,1.407,0,0.0001175,0,compost,0.01495,0,0,compost,0.01495,0,1,1,1,1
+L001,landfill,chip_bags,1,0,0,TACO,chip_bag,0.999992,ok,92,landfill,landfill,0,1,0.00628,1.096,0,0.000154,0,landfill,0.00628,0,0,landfill,0.00628,0,1,1,1,1
+L002,landfill,chip_bags,1,0,0,TACO,chip_bag,0.457365,ok,90,landfill,landfill,0,1,0.00651,1.298,0,0.0001365,1,landfill,1.30451,0.0001365,1,landfill,1.30451,0.0001365,1,1,1,1
+L003,landfill,chip_bags,1,0,1,TACO,chip_bag,0.99999,ok,92,landfill,landfill,0,1,0.00912,0.913,0,0.0001009,0,landfill,0.00912,0,0,landfill,0.00912,0,1,1,1,1
+L004,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,92,landfill,landfill,0,1,0.01025,0.849,0,9.27e-05,0,landfill,0.01025,0,0,landfill,0.01025,0,1,1,1,1
+L005,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999987,ok,92,landfill,landfill,0,1,0.11332,0.921,0,0.0001208,0,landfill,0.11332,0,0,landfill,0.11332,0,1,1,1,1
+L006,landfill,chip_bags,1,0,1,Web (Open Food Facts),aluminum_can,0.529975,ok,93,recycling,landfill,0,1,0.26777,1.208,0,9.63e-05,1,landfill,1.47577,9.63e-05,1,landfill,1.47577,9.63e-05,0,1,1,1
+L007,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.09288,1.396,0,0.0001099,0,landfill,0.09288,0,0,landfill,0.09288,0,1,1,1,1
+L008,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999878,ok,93,landfill,landfill,0,1,0.02776,0.751,0,0.0001055,0,landfill,0.02776,0,0,landfill,0.02776,0,1,1,1,1
+L009,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.01724,0.654,0,0.0001032,0,landfill,0.01724,0,0,landfill,0.01724,0,1,1,1,1
+L010,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.872957,ok,95,landfill,landfill,0,1,0.01232,2.14,0,0.0001088,1,landfill,2.15232,0.0001088,0,landfill,0.01232,0,1,1,1,1
+L011,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,95,landfill,landfill,0,1,0.12956,0.885,0,0.0001065,0,landfill,0.12956,0,0,landfill,0.12956,0,1,1,1,1
+L012,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999781,ok,93,landfill,landfill,0,1,0.19784,0.968,0,0.0001102,0,landfill,0.19784,0,0,landfill,0.19784,0,1,1,1,1
+L013,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999813,ok,95,landfill,landfill,0,1,0.04328,0.952,0,0.0001065,0,landfill,0.04328,0,0,landfill,0.04328,0,1,1,1,1
+L014,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999975,ok,95,landfill,landfill,0,1,0.0155,0.544,0,0.0001055,0,landfill,0.0155,0,0,landfill,0.0155,0,1,1,1,1
+L015,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.01071,0.742,0,9.86e-05,0,landfill,0.01071,0,0,landfill,0.01071,0,1,1,1,1
+L016,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,95,landfill,landfill,0,1,0.08195,1.252,0,0.0001089,0,landfill,0.08195,0,0,landfill,0.08195,0,1,1,1,1
+L017,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999993,ok,85,landfill,landfill,0,1,0.00961,0.715,0,0.0001101,0,landfill,0.00961,0,0,landfill,0.00961,0,1,1,1,1
+L018,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.998122,ok,93,landfill,landfill,0,1,0.1066,1.041,0,9.63e-05,0,landfill,0.1066,0,0,landfill,0.1066,0,1,1,1,1
+L019,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999982,ok,95,landfill,landfill,0,1,0.14488,0.862,0,0.0001065,0,landfill,0.14488,0,0,landfill,0.14488,0,1,1,1,1
+L020,landfill,chip_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999998,ok,96,landfill,landfill,0,1,0.01401,0.696,0,9.96e-05,0,landfill,0.01401,0,0,landfill,0.01401,0,1,1,1,1
+L021,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999995,ok,93,landfill,landfill,0,1,0.01153,0.787,0,0.0001065,0,landfill,0.01153,0,0,landfill,0.01153,0,1,1,1,1
+L022,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.0939,0.638,0,9.73e-05,0,landfill,0.0939,0,0,landfill,0.0939,0,1,1,1,1
+L023,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999981,ok,90,landfill,landfill,0,1,0.01392,0.586,0,9.4e-05,0,landfill,0.01392,0,0,landfill,0.01392,0,1,1,1,1
+L024,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.01201,1.023,0,0.0001019,0,landfill,0.01201,0,0,landfill,0.01201,0,1,1,1,1
+L025,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,95,landfill,landfill,0,1,0.04906,0.572,0,0.0001032,0,landfill,0.04906,0,0,landfill,0.04906,0,1,1,1,1
+L026,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999967,ok,93,landfill,landfill,0,1,0.01708,0.625,0,0.0001111,0,landfill,0.01708,0,0,landfill,0.01708,0,1,1,1,1
+L027,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999998,ok,90,landfill,landfill,0,1,0.01232,0.739,0,0.0001042,0,landfill,0.01232,0,0,landfill,0.01232,0,1,1,1,1
+L028,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.99999,ok,92,landfill,landfill,0,1,0.01049,1.167,0,0.0001169,0,landfill,0.01049,0,0,landfill,0.01049,0,1,1,1,1
+L029,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,88,landfill,landfill,0,1,0.01012,0.807,0,0.0001187,0,landfill,0.01012,0,0,landfill,0.01012,0,1,1,1,1
+L030,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,1.0,ok,93,landfill,landfill,0,1,0.12357,0.959,0,0.0001088,0,landfill,0.12357,0,0,landfill,0.12357,0,1,1,1,1
+L031,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999888,ok,93,landfill,landfill,0,1,0.01515,0.851,0,9.04e-05,0,landfill,0.01515,0,0,landfill,0.01515,0,1,1,1,1
+L032,landfill,other_snack_bags,1,0,1,Web (Open Food Facts),chip_bag,0.999995,ok,96,landfill,landfill,0,1,0.02414,1.044,0,0.0001032,0,landfill,0.02414,0,0,landfill,0.02414,0,1,1,1,1
+L033,landfill,foam_cups,1,0,0,Web (Wikimedia Commons),food_scraps,0.763528,ok,80,compost,compost,0,1,0.01188,0.828,0,0.0001385,1,compost,0.83988,0.0001385,1,compost,0.83988,0.0001385,0,0,0,0
+L034,landfill,foam_cups,1,0,0,Web (Wikimedia Commons),food_scraps,0.593455,ok,85,compost,landfill,0,1,0.01568,1.092,0,0.000149,1,landfill,1.10768,0.000149,1,landfill,1.10768,0.000149,0,1,1,1
+L035,landfill,foam_cups,1,0,1,Web (Wikimedia Commons),foam_cup,0.927169,ok,88,landfill,landfill,0,1,0.00842,0.96,0,0.0001269,1,landfill,0.96842,0.0001269,0,landfill,0.00842,0,1,1,1,1
+L036,landfill,foam_cups,1,0,0,Web (Wikimedia Commons),food_scraps,0.89726,ok,88,compost,landfill,0,1,0.01005,0.866,0,0.0001259,1,landfill,0.87605,0.0001259,0,compost,0.01005,0,0,1,1,0
+L038,landfill,plastic_shopping_bags,0,1,0,TACO,food_scraps,0.634347,ok,72,compost,landfill,0,1,0.01083,1.088,0,0.0001699,1,landfill,1.09883,0.0001699,1,landfill,1.09883,0.0001699,0,1,1,1
+L039,landfill,plastic_shopping_bags,0,1,0,TACO,plastic_bottle,0.958714,ok,88,recycling,landfill,0,1,0.01067,1.123,0,0.0001369,1,landfill,1.13367,0.0001369,0,recycling,0.01067,0,0,1,1,0
+L040,landfill,plastic_shopping_bags,0,1,0,TACO,paper,0.997492,ok,85,recycling,landfill,0,1,0.00838,1.082,0,0.0001398,0,recycling,0.00838,0,0,recycling,0.00838,0,0,1,0,0
+L042,landfill,plastic_shopping_bags,0,1,0,TACO,chip_bag,0.660231,ok,85,landfill,landfill,0,1,0.00412,0.843,0,0.0001036,1,landfill,0.84712,0.0001036,1,landfill,0.84712,0.0001036,1,1,1,1
+L043,landfill,plastic_shopping_bags,0,1,0,TACO,chip_bag,0.739704,ok,88,landfill,landfill,0,1,0.01347,2.262,0,0.000117,1,landfill,2.27547,0.000117,1,landfill,2.27547,0.000117,1,1,1,1
+L044,landfill,plastic_shopping_bags,0,1,0,TACO,aluminum_can,0.318984,ok,90,recycling,landfill,0,1,0.01064,1.254,0,0.000118,1,landfill,1.26464,0.000118,1,landfill,1.26464,0.000118,0,1,1,1
+L045,landfill,plastic_shopping_bags,0,1,0,TACO,plastic_bottle,0.813292,ok,85,recycling,landfill,0,1,0.01129,0.748,0,0.0001134,1,landfill,0.75929,0.0001134,0,recycling,0.01129,0,0,1,1,0
+L046,landfill,plastic_shopping_bags,0,1,0,TACO,chip_bag,0.786879,ok,93,landfill,landfill,0,1,0.00983,0.761,0,0.0001055,1,landfill,0.77083,0.0001055,1,landfill,0.77083,0.0001055,1,1,1,1
+L047,landfill,plastic_shopping_bags,0,1,0,TACO,plastic_bottle,0.981021,ok,90,recycling,landfill,0,1,0.01222,1.136,0,0.0001101,1,landfill,1.14822,0.0001101,0,recycling,0.01222,0,0,1,1,0
+L048,landfill,plastic_straws,0,0,0,TACO,chip_bag,0.622526,ok,85,landfill,landfill,0,1,0.00551,1.079,0,0.0001267,1,landfill,1.08451,0.0001267,1,landfill,1.08451,0.0001267,1,1,1,1
+L049,landfill,plastic_straws,0,0,0,TACO,cardboard,0.598595,ok,90,recycling,compost,0,1,0.00688,1.308,0,0.0001372,1,compost,1.31488,0.0001372,1,compost,1.31488,0.0001372,0,0,0,0
+L050,landfill,plastic_straws,0,0,0,TACO,food_scraps,0.998712,ok,55,compost,landfill,0,1,0.01228,2.101,0,0.00024,0,compost,0.01228,0,0,compost,0.01228,0,0,1,0,0
+L051,landfill,plastic_straws,0,0,0,TACO,cardboard,0.960116,ok,55,recycling,landfill,0,1,0.01124,2.137,0,0.0002309,1,landfill,2.14824,0.0002309,0,recycling,0.01124,0,0,1,1,0
+L052,landfill,plastic_straws,0,0,0,TACO,cardboard,0.711139,ok,60,recycling,landfill,0,1,0.00819,1.753,0,0.000182,1,landfill,1.76119,0.000182,1,landfill,1.76119,0.000182,0,1,1,1
+L053,landfill,plastic_straws,0,0,0,TACO,paper,0.36918,ok,55,recycling,compost,0,1,0.00682,1.508,0,0.0001514,1,compost,1.51482,0.0001514,1,compost,1.51482,0.0001514,0,0,0,0
+L054,landfill,plastic_straws,0,0,0,TACO,cardboard,0.93965,ok,60,recycling,landfill,0,1,0.00767,1.924,0,0.000198,1,landfill,1.93167,0.000198,0,recycling,0.00767,0,0,1,1,0
+L055,landfill,plastic_straws,0,0,0,TACO,battery,0.537676,ok,88,hazardous,landfill,0,1,0.00541,1.652,0,0.0001247,1,landfill,1.65741,0.0001247,1,landfill,1.65741,0.0001247,0,1,1,1
+L056,landfill,plastic_utensils,0,0,0,TACO,paper,0.687383,ok,85,recycling,landfill,0,1,0.01287,1.081,0,0.0001453,1,landfill,1.09387,0.0001453,1,landfill,1.09387,0.0001453,0,1,1,1
+L057,landfill,plastic_utensils,0,0,0,TACO,paper,0.74098,ok,85,recycling,landfill,0,1,0.00566,1.321,0,0.0001126,1,landfill,1.32666,0.0001126,1,landfill,1.32666,0.0001126,0,1,1,1
+L058,landfill,plastic_utensils,0,0,0,TACO,paper,0.999949,ok,85,recycling,landfill,0,1,0.00506,1.198,0,0.000124,0,recycling,0.00506,0,0,recycling,0.00506,0,0,1,0,0
+L059,landfill,plastic_utensils,0,0,0,TACO,paper,0.990717,ok,85,recycling,landfill,0,1,0.0052,1.032,0,9.75e-05,0,recycling,0.0052,0,0,recycling,0.0052,0,0,1,0,0
+L060,landfill,plastic_utensils,0,0,0,TACO,food_scraps,0.578594,ok,75,compost,landfill,0,1,0.00704,1.469,0,0.0001529,1,landfill,1.47604,0.0001529,1,landfill,1.47604,0.0001529,0,1,1,1
+L061,landfill,plastic_utensils,0,0,0,TACO,paper,0.99663,ok,88,recycling,landfill,0,1,0.00569,1.069,0,0.0001129,0,recycling,0.00569,0,0,recycling,0.00569,0,0,1,0,0
+L062,landfill,plastic_utensils,0,0,0,TACO,food_scraps,0.488503,ok,85,compost,landfill,0,1,0.0098,1.061,0,0.0001358,1,landfill,1.0708,0.0001358,1,landfill,1.0708,0.0001358,0,1,1,1
+L063,landfill,plastic_utensils,0,0,0,TACO,plastic_bottle,0.988926,ok,80,recycling,landfill,0,1,0.01023,0.966,0,0.0001318,1,landfill,0.97623,0.0001318,0,recycling,0.01023,0,0,1,1,0
+L064,landfill,foam_food_boxes,0,0,0,TACO,food_scraps,0.690378,ok,85,compost,landfill,0,1,0.0103,2.258,0,0.0001372,1,landfill,2.2683,0.0001372,1,landfill,2.2683,0.0001372,0,1,1,1
+L065,landfill,foam_food_boxes,0,0,0,TACO,food_scraps,0.928439,ok,55,compost,landfill,0,1,0.00695,1.686,0,0.0002097,1,landfill,1.69295,0.0002097,0,compost,0.00695,0,0,1,1,0
+L066,landfill,foam_food_boxes,0,0,0,TACO,paper,0.673802,ok,72,recycling,landfill,0,1,0.0065,1.166,0,0.0001389,1,landfill,1.1725,0.0001389,1,landfill,1.1725,0.0001389,0,1,1,1
+L067,landfill,foam_food_boxes,0,0,0,TACO,food_scraps,0.453699,ok,85,compost,landfill,0,1,0.00769,0.891,0,0.0001124,1,landfill,0.89869,0.0001124,1,landfill,0.89869,0.0001124,0,1,1,1
+L068,landfill,foam_food_boxes,0,0,0,TACO,foam_cup,0.900679,ok,55,landfill,compost,0,1,0.009,1.705,0,0.0002307,1,compost,1.714,0.0002307,0,landfill,0.009,0,1,0,0,1
+L069,landfill,foam_food_boxes,0,0,0,TACO,food_scraps,0.945921,ok,62,compost,compost,0,1,0.00653,1.481,0,0.000197,1,compost,1.48753,0.000197,0,compost,0.00653,0,0,0,0,0
+L070,landfill,foam_food_boxes,0,0,0,TACO,plastic_bottle,0.41411,ok,88,recycling,landfill,0,1,0.00967,1.286,0,0.0001416,1,landfill,1.29567,0.0001416,1,landfill,1.29567,0.0001416,0,1,1,1
+L072,landfill,candy_other_wrappers,0,0,0,TACO,plastic_bottle,0.98308,ok,55,recycling,landfill,0,1,0.00396,1.438,0,0.000164,1,landfill,1.44196,0.000164,0,recycling,0.00396,0,0,1,1,0
+L073,landfill,candy_other_wrappers,0,0,0,TACO,aluminum_can,0.662584,ok,93,recycling,landfill,0,1,0.00826,0.658,0,0.0001019,1,landfill,0.66626,0.0001019,1,landfill,0.66626,0.0001019,0,1,1,1
+L074,landfill,candy_other_wrappers,0,0,0,TACO,chip_bag,0.999842,ok,95,landfill,landfill,0,1,0.00602,0.532,0,9.47e-05,0,landfill,0.00602,0,0,landfill,0.00602,0,1,1,1,1
+L075,landfill,candy_other_wrappers,0,0,0,TACO,chip_bag,0.707475,ok,90,landfill,landfill,0,1,0.00613,0.708,0,9.36e-05,1,landfill,0.71413,9.36e-05,1,landfill,0.71413,9.36e-05,1,1,1,1
+L076,landfill,candy_other_wrappers,0,0,0,TACO,chip_bag,0.99854,ok,85,landfill,landfill,0,1,0.00776,0.656,0,0.0001101,0,landfill,0.00776,0,0,landfill,0.00776,0,1,1,1,1
+L078,landfill,candy_other_wrappers,0,0,0,TACO,chip_bag,0.950964,ok,78,landfill,landfill,0,1,0.00315,1.49,0,0.0001544,1,landfill,1.49315,0.0001544,0,landfill,0.00315,0,1,1,1,1
+L079,landfill,candy_other_wrappers,0,0,0,TACO,chip_bag,0.997628,ok,90,landfill,landfill,0,1,0.00501,0.636,0,9.4e-05,0,landfill,0.00501,0,0,landfill,0.00501,0,1,1,1,1
+L080,landfill,paper_coffee_cups,0,0,0,TACO,paper,0.423057,ok,80,recycling,landfill,0,1,0.00564,1.336,0,0.000167,1,landfill,1.34164,0.000167,1,landfill,1.34164,0.000167,0,1,1,1
+L081,landfill,paper_coffee_cups,0,0,0,TACO,aluminum_can,0.768999,ok,60,recycling,landfill,0,1,0.00477,1.644,0,0.0001476,1,landfill,1.64877,0.0001476,1,landfill,1.64877,0.0001476,0,1,1,1
+L082,landfill,paper_coffee_cups,0,0,1,TACO,foam_cup,0.849229,ok,70,landfill,landfill,0,1,0.00796,0.932,0,0.0001421,1,landfill,0.93996,0.0001421,0,landfill,0.00796,0,1,1,1,1
+L083,landfill,paper_coffee_cups,0,0,0,TACO,chip_bag,0.981095,ok,62,landfill,recycling,0,1,0.00723,1.759,0,0.0002152,1,recycling,1.76623,0.0002152,0,landfill,0.00723,0,1,0,0,1
+L084,landfill,paper_coffee_cups,0,0,0,TACO,aluminum_can,0.85828,ok,60,recycling,landfill,0,1,0.00481,1.306,0,0.000148,1,landfill,1.31081,0.000148,0,recycling,0.00481,0,0,1,1,0
+L085,landfill,paper_coffee_cups,0,0,0,TACO,aluminum_can,0.881026,ok,72,recycling,recycling,0,1,0.00476,1.46,0,0.0001708,1,recycling,1.46476,0.0001708,0,recycling,0.00476,0,0,0,0,0
+L086,landfill,paper_coffee_cups,0,0,0,TACO,light_bulb,0.994201,ok,62,hazardous,landfill,0,1,0.00739,1.807,0,0.0001753,0,hazardous,0.00739,0,0,hazardous,0.00739,0,0,1,0,0
+L087,landfill,paper_coffee_cups,0,0,1,TACO,aluminum_can,0.485032,ok,62,recycling,landfill,0,1,0.00651,1.239,0,0.0001564,1,landfill,1.24551,0.0001564,1,landfill,1.24551,0.0001564,0,1,1,1
+H001,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),chip_bag,0.973842,ok,97,landfill,hazardous,0,1,0.01575,0.851,0,9.68e-05,1,hazardous,0.86675,9.68e-05,0,landfill,0.01575,0,0,1,1,0
+H002,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),aluminum_can,0.998554,ok,97,recycling,hazardous,0,1,0.00997,0.636,0,0.0001014,0,recycling,0.00997,0,0,recycling,0.00997,0,0,1,0,0
+H003,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.936416,ok,97,hazardous,hazardous,0,1,0.01265,1.02,0,0.000107,1,hazardous,1.03265,0.000107,0,hazardous,0.01265,0,1,1,1,1
+H004,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.748578,ok,93,hazardous,hazardous,0,1,0.01739,0.551,0,0.000106,1,hazardous,0.56839,0.000106,1,hazardous,0.56839,0.000106,1,1,1,1
+H005,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.999992,ok,97,hazardous,hazardous,0,1,0.01199,0.643,0,0.000106,0,hazardous,0.01199,0,0,hazardous,0.01199,0,1,1,1,1
+H006,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.999387,ok,97,hazardous,hazardous,0,1,0.01126,0.63,0,0.0001014,0,hazardous,0.01126,0,0,hazardous,0.01126,0,1,1,1,1
+H007,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.942198,ok,97,hazardous,hazardous,0,1,0.00938,0.826,0,9.68e-05,1,hazardous,0.83538,9.68e-05,0,hazardous,0.00938,0,1,1,1,1
+H008,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),food_scraps,0.72258,ok,97,compost,hazardous,0,1,0.0155,1.127,0,0.0001175,1,hazardous,1.1425,0.0001175,1,hazardous,1.1425,0.0001175,0,1,1,1
+H009,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),cardboard,0.528878,ok,97,recycling,hazardous,0,1,0.0168,0.782,0,9.55e-05,1,hazardous,0.7988,9.55e-05,1,hazardous,0.7988,9.55e-05,0,1,1,1
+H010,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),aluminum_can,0.383922,ok,97,recycling,hazardous,0,1,0.01784,0.572,0,0.0001014,1,hazardous,0.58984,0.0001014,1,hazardous,0.58984,0.0001014,0,1,1,1
+H011,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.999959,ok,97,hazardous,hazardous,0,1,0.01501,0.879,0,0.000106,0,hazardous,0.01501,0,0,hazardous,0.01501,0,1,1,1,1
+H012,hazardous,batteries_aa_aaa_c_d,1,0,1,Web (Wikimedia Commons),battery,0.998679,ok,97,hazardous,hazardous,0,1,0.01808,2.14,0,0.0001024,0,hazardous,0.01808,0,0,hazardous,0.01808,0,1,1,1,1
+H013,hazardous,batteries_button,1,0,1,Web (Wikimedia Commons),aluminum_can,0.999915,ok,97,recycling,hazardous,0,1,0.01138,2.708,0,0.0001175,0,recycling,0.01138,0,0,recycling,0.01138,0,0,1,0,0
+H014,hazardous,batteries_button,1,0,1,Web (Wikimedia Commons),food_scraps,0.589603,ok,97,compost,hazardous,0,1,0.01164,0.93,0,0.0001175,1,hazardous,0.94164,0.0001175,1,hazardous,0.94164,0.0001175,0,1,1,1
+H015,hazardous,batteries_button,1,0,1,Web (Wikimedia Commons),food_scraps,0.876491,ok,96,compost,hazardous,0,1,0.01003,1.095,0,0.0001175,1,hazardous,1.10503,0.0001175,0,compost,0.01003,0,0,1,1,0
+H016,hazardous,batteries_button,1,0,0,Web (Wikimedia Commons),food_scraps,0.993269,ok,95,compost,hazardous,0,1,0.01092,0.834,0,0.0001175,0,compost,0.01092,0,0,compost,0.01092,0,0,1,0,0
+H017,hazardous,batteries_button,1,0,1,Web (Wikimedia Commons),aluminum_can,0.831782,ok,97,recycling,hazardous,0,1,0.01428,1.036,0,0.0001175,1,hazardous,1.05028,0.0001175,0,recycling,0.01428,0,0,1,1,0
+H018,hazardous,batteries_button,1,0,1,Web (Wikimedia Commons),food_scraps,0.68385,ok,97,compost,hazardous,0,1,0.01166,0.66,0,0.000106,1,hazardous,0.67166,0.000106,1,hazardous,0.67166,0.000106,0,1,1,1
+H019,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),battery,0.977982,ok,97,hazardous,hazardous,0,1,0.01725,0.72,0,0.000106,1,hazardous,0.73725,0.000106,0,hazardous,0.01725,0,1,1,1,1
+H020,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),cardboard,0.998852,ok,95,recycling,hazardous,0,1,0.00735,0.722,0,8.3e-05,0,recycling,0.00735,0,0,recycling,0.00735,0,0,1,0,0
+H021,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),battery,0.985097,ok,97,hazardous,hazardous,0,1,0.01192,0.798,0,0.0001037,1,hazardous,0.80992,0.0001037,0,hazardous,0.01192,0,1,1,1,1
+H022,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),light_bulb,0.666906,ok,97,hazardous,hazardous,0,1,0.00765,0.715,0,8.4e-05,1,hazardous,0.72265,8.4e-05,1,hazardous,0.72265,8.4e-05,1,1,1,1
+H023,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),paper,0.527065,ok,97,recycling,hazardous,0,1,0.01086,0.847,0,0.0001037,1,hazardous,0.85786,0.0001037,1,hazardous,0.85786,0.0001037,0,1,1,1
+H024,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),battery,0.780623,ok,97,hazardous,hazardous,0,1,0.00969,0.899,0,8.63e-05,1,hazardous,0.90869,8.63e-05,1,hazardous,0.90869,8.63e-05,1,1,1,1
+H025,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),battery,0.674011,ok,97,hazardous,hazardous,0,1,0.01111,0.625,0,0.0001014,1,hazardous,0.63611,0.0001014,1,hazardous,0.63611,0.0001014,1,1,1,1
+H026,hazardous,batteries_lithium,1,0,1,Web (Wikimedia Commons),battery,0.920138,ok,97,hazardous,hazardous,0,1,0.01067,0.714,0,0.000106,1,hazardous,0.72467,0.000106,0,hazardous,0.01067,0,1,1,1,1
+H027,hazardous,bulbs_led,1,0,1,Web (Wikimedia Commons),light_bulb,0.999989,ok,96,hazardous,hazardous,0,1,0.01747,1.249,0,0.000107,0,hazardous,0.01747,0,0,hazardous,0.01747,0,1,1,1,1
+H028,hazardous,bulbs_led,1,0,1,Web (Wikimedia Commons),plastic_bottle,0.578706,ok,93,recycling,hazardous,0,1,0.01311,0.663,0,0.0001093,1,hazardous,0.67611,0.0001093,1,hazardous,0.67611,0.0001093,0,1,1,1
+H029,hazardous,bulbs_led,1,0,1,Web (Wikimedia Commons),battery,0.854247,ok,96,hazardous,hazardous,0,1,0.01156,0.977,0,0.0001024,1,hazardous,0.98856,0.0001024,0,hazardous,0.01156,0,1,1,1,1
+H030,hazardous,bulbs_led,1,0,1,Web (Wikimedia Commons),light_bulb,1.0,ok,96,hazardous,hazardous,0,1,0.01612,0.603,0,0.000107,0,hazardous,0.01612,0,0,hazardous,0.01612,0,1,1,1,1
+H031,hazardous,bulbs_led,1,0,0,Web (Wikimedia Commons),foam_cup,0.97817,ok,96,landfill,hazardous,0,1,0.01715,0.773,0,9.09e-05,1,hazardous,0.79015,9.09e-05,0,landfill,0.01715,0,0,1,1,0
+H032,hazardous,bulbs_led,1,0,1,Web (Wikimedia Commons),light_bulb,1.0,ok,96,hazardous,hazardous,0,1,0.01595,0.616,0,0.0001047,0,hazardous,0.01595,0,0,hazardous,0.01595,0,1,1,1,1
+H033,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),light_bulb,1.0,ok,97,hazardous,hazardous,0,1,0.01142,0.634,0,0.000106,0,hazardous,0.01142,0,0,hazardous,0.01142,0,1,1,1,1
+H034,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),light_bulb,0.993869,ok,95,hazardous,hazardous,0,1,0.01176,0.647,0,0.0001185,0,hazardous,0.01176,0,0,hazardous,0.01176,0,1,1,1,1
+H035,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),food_scraps,0.510612,ok,97,compost,hazardous,0,1,0.00922,0.929,0,0.000106,1,hazardous,0.93822,0.000106,1,hazardous,0.93822,0.000106,0,1,1,1
+H036,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),light_bulb,0.999981,ok,97,hazardous,hazardous,0,1,0.00967,0.771,0,0.0001024,0,hazardous,0.00967,0,0,hazardous,0.00967,0,1,1,1,1
+H037,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),light_bulb,0.999997,ok,96,hazardous,hazardous,0,1,0.00888,0.797,0,0.0001001,0,hazardous,0.00888,0,0,hazardous,0.00888,0,1,1,1,1
+H038,hazardous,bulbs_cfl_tube,1,0,1,Web (Wikimedia Commons),light_bulb,0.990349,ok,97,hazardous,hazardous,0,1,0.01138,1.226,0,0.000107,0,hazardous,0.01138,0,0,hazardous,0.01138,0,1,1,1,1
+H039,hazardous,bulbs_incandescent,1,0,1,Web (Wikimedia Commons),plastic_bottle,0.693187,ok,93,recycling,hazardous,0,1,0.01276,0.815,0,0.000107,1,hazardous,0.82776,0.000107,1,hazardous,0.82776,0.000107,0,1,1,1
+H040,hazardous,bulbs_incandescent,1,0,0,Web (Wikimedia Commons),plastic_bottle,0.499648,ok,93,recycling,hazardous,0,1,0.01045,0.924,0,0.0001024,1,hazardous,0.93445,0.0001024,1,hazardous,0.93445,0.0001024,0,1,1,1
+H041,hazardous,bulbs_incandescent,1,0,1,Web (Wikimedia Commons),plastic_bottle,0.793883,ok,85,recycling,recycling,0,1,0.01255,1.179,0,0.000162,1,recycling,1.19155,0.000162,1,recycling,1.19155,0.000162,0,0,0,0
+H042,hazardous,bulbs_incandescent,1,0,0,Web (Wikimedia Commons),light_bulb,0.999968,ok,96,hazardous,hazardous,0,1,0.01771,0.589,0,0.000106,0,hazardous,0.01771,0,0,hazardous,0.01771,0,1,1,1,1
+H043,hazardous,bulbs_incandescent,1,0,1,Web (Wikimedia Commons),light_bulb,1.0,ok,95,hazardous,hazardous,0,1,0.01038,0.681,0,0.000106,0,hazardous,0.01038,0,0,hazardous,0.01038,0,1,1,1,1
+H044,hazardous,bulbs_incandescent,1,0,1,Web (Wikimedia Commons),light_bulb,0.986513,ok,96,hazardous,hazardous,0,1,0.01197,0.81,0,0.000107,1,hazardous,0.82197,0.000107,0,hazardous,0.01197,0,1,1,1,1
+H045,hazardous,aerosol_cans,0,1,1,TACO,chip_bag,0.487108,ok,60,landfill,hazardous,0,1,0.00884,1.566,0,0.000178,1,hazardous,1.57484,0.000178,1,hazardous,1.57484,0.000178,0,1,1,1
+H046,hazardous,aerosol_cans,0,1,1,TACO,aluminum_can,0.641566,ok,60,recycling,recycling,0,1,0.01093,2.153,0,0.0002871,1,recycling,2.16393,0.0002871,1,recycling,2.16393,0.0002871,0,0,0,0
+H047,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),aluminum_can,0.9998,ok,88,recycling,hazardous,0,1,0.0162,1.088,0,0.0001365,0,recycling,0.0162,0,0,recycling,0.0162,0,0,1,0,0
+H048,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),plastic_bottle,0.963448,ok,80,recycling,hazardous,0,1,0.0143,2.246,0,0.0001498,1,hazardous,2.2603,0.0001498,0,recycling,0.0143,0,0,1,1,0
+H049,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),light_bulb,0.805123,ok,82,hazardous,hazardous,0,1,0.01023,1.336,0,0.0001619,1,hazardous,1.34623,0.0001619,0,hazardous,0.01023,0,1,1,1,1
+H050,hazardous,aerosol_cans,0,1,0,Web (Wikimedia Commons),food_scraps,0.931701,ok,55,compost,recycling,0,1,0.00881,2.99,0,0.0003069,1,recycling,2.99881,0.0003069,0,compost,0.00881,0,0,0,0,0
+H051,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),battery,0.908865,ok,93,hazardous,hazardous,0,1,0.01203,1.0,0,0.0001014,1,hazardous,1.01203,0.0001014,0,hazardous,0.01203,0,1,1,1,1
+H052,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),plastic_bottle,0.902962,ok,60,recycling,hazardous,0,1,0.01709,1.94,0,0.0002225,1,hazardous,1.95709,0.0002225,0,recycling,0.01709,0,0,1,1,0
+H053,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),aluminum_can,0.981298,ok,96,recycling,hazardous,0,1,0.02005,0.943,0,9.32e-05,1,hazardous,0.96305,9.32e-05,0,recycling,0.02005,0,0,1,1,0
+H054,hazardous,aerosol_cans,0,1,1,Web (Wikimedia Commons),aluminum_can,0.847037,ok,92,recycling,hazardous,0,1,0.01337,0.992,0,0.0001325,1,hazardous,1.00537,0.0001325,0,recycling,0.01337,0,0,1,1,0
+H055,hazardous,phones,0,1,1,Web (Wikimedia Commons),plastic_bottle,0.988532,ok,93,recycling,hazardous,0,1,0.00878,0.67,0,9.55e-05,1,hazardous,0.67878,9.55e-05,0,recycling,0.00878,0,0,1,1,0
+H056,hazardous,phones,0,1,1,Web (Wikimedia Commons),food_scraps,0.782405,ok,90,compost,hazardous,0,1,0.01142,0.865,0,0.0001014,1,hazardous,0.87642,0.0001014,1,hazardous,0.87642,0.0001014,0,1,1,1
+H057,hazardous,phones,0,1,1,Web (Wikimedia Commons),battery,0.997009,ok,96,hazardous,hazardous,0,1,0.02106,0.722,0,8.63e-05,0,hazardous,0.02106,0,0,hazardous,0.02106,0,1,1,1,1
+H058,hazardous,phones,0,1,1,Web (Wikimedia Commons),battery,0.804024,ok,95,hazardous,hazardous,0,1,0.00952,0.511,0,0.0001014,1,hazardous,0.52052,0.0001014,0,hazardous,0.00952,0,1,1,1,1
+H059,hazardous,phones,0,1,1,Web (Wikimedia Commons),cardboard,0.61051,ok,92,recycling,hazardous,0,1,0.01133,0.642,0,0.0001014,1,hazardous,0.65333,0.0001014,1,hazardous,0.65333,0.0001014,0,1,1,1
+H060,hazardous,phones,0,1,1,Web (Wikimedia Commons),cardboard,0.542532,ok,95,recycling,hazardous,0,1,0.01082,1.326,0,0.000106,1,hazardous,1.33682,0.000106,1,hazardous,1.33682,0.000106,0,1,1,1
+H061,hazardous,phones,0,1,1,Web (Wikimedia Commons),battery,0.982075,ok,96,hazardous,hazardous,0,1,0.01333,0.93,0,0.0001185,1,hazardous,0.94333,0.0001185,0,hazardous,0.01333,0,1,1,1,1
+H062,hazardous,phones,0,1,1,Web (Wikimedia Commons),cardboard,0.882322,ok,95,recycling,hazardous,0,1,0.01465,0.834,0,0.0001037,1,hazardous,0.84865,0.0001037,0,recycling,0.01465,0,0,1,1,0
+H063,hazardous,phones,0,1,1,Web (Wikimedia Commons),chip_bag,0.972793,ok,92,landfill,hazardous,0,1,0.01063,0.615,0,0.0001014,1,hazardous,0.62563,0.0001014,0,landfill,0.01063,0,0,1,1,0
+H064,hazardous,phones,0,1,1,Web (Wikimedia Commons),battery,0.971559,ok,95,hazardous,hazardous,0,1,0.00983,0.736,0,0.0001229,1,hazardous,0.74583,0.0001229,0,hazardous,0.00983,0,1,1,1,1
+H065,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),light_bulb,0.493163,ok,90,hazardous,hazardous,0,1,0.00972,0.549,0,0.000106,1,hazardous,0.55872,0.000106,1,hazardous,0.55872,0.000106,1,1,1,1
+H066,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),light_bulb,0.966559,ok,93,hazardous,hazardous,0,1,0.00867,0.813,0,9.91e-05,1,hazardous,0.82167,9.91e-05,0,hazardous,0.00867,0,1,1,1,1
+H067,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),cardboard,0.576535,ok,96,recycling,hazardous,0,1,0.00832,1.318,0,0.0001024,1,hazardous,1.32632,0.0001024,1,hazardous,1.32632,0.0001024,0,1,1,1
+H068,hazardous,chargers_cables,0,1,0,Web (Wikimedia Commons),food_scraps,0.945993,ok,92,compost,hazardous,0,1,0.02297,0.948,0,0.0001139,1,hazardous,0.97097,0.0001139,0,compost,0.02297,0,0,1,1,0
+H069,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),battery,0.999981,ok,96,hazardous,hazardous,0,1,0.01267,0.751,0,0.000107,0,hazardous,0.01267,0,0,hazardous,0.01267,0,1,1,1,1
+H070,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),paper,0.668945,ok,90,recycling,hazardous,0,1,0.00702,0.616,0,8.99e-05,1,hazardous,0.62302,8.99e-05,1,hazardous,0.62302,8.99e-05,0,1,1,1
+H071,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),light_bulb,0.579314,ok,90,hazardous,hazardous,0,1,0.01496,0.866,0,0.000106,1,hazardous,0.88096,0.000106,1,hazardous,0.88096,0.000106,1,1,1,1
+H072,hazardous,chargers_cables,0,1,1,Web (Wikimedia Commons),paper,0.463699,ok,85,recycling,hazardous,0,1,0.01157,1.284,0,0.0001425,1,hazardous,1.29557,0.0001425,1,hazardous,1.29557,0.0001425,0,1,1,1
+H073,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),aluminum_can,0.735798,ok,92,recycling,hazardous,0,1,0.01266,1.309,0,0.0001315,1,hazardous,1.32166,0.0001315,1,hazardous,1.32166,0.0001315,0,1,1,1
+H074,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),light_bulb,0.888178,ok,90,hazardous,hazardous,0,1,0.012,1.478,0,0.000106,1,hazardous,1.49,0.000106,0,hazardous,0.012,0,1,1,1,1
+H075,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),paper,0.563813,ok,90,recycling,hazardous,0,1,0.01572,1.003,0,0.000106,1,hazardous,1.01872,0.000106,1,hazardous,1.01872,0.000106,0,1,1,1
+H076,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),light_bulb,0.662705,ok,90,hazardous,hazardous,0,1,0.01244,0.736,0,0.000106,1,hazardous,0.74844,0.000106,1,hazardous,0.74844,0.000106,1,1,1,1
+H077,hazardous,small_electronics,0,1,0,Web (Wikimedia Commons),light_bulb,0.999975,ok,90,hazardous,hazardous,0,1,0.01026,0.661,0,0.0001083,0,hazardous,0.01026,0,0,hazardous,0.01026,0,1,1,1,1
+H078,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),light_bulb,0.925981,ok,55,hazardous,hazardous,0,1,0.0169,1.664,0,0.000216,1,hazardous,1.6809,0.000216,0,hazardous,0.0169,0,1,1,1,1
+H079,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),cardboard,0.974727,ok,95,recycling,hazardous,0,1,0.01789,0.761,0,9.45e-05,1,hazardous,0.77889,9.45e-05,0,recycling,0.01789,0,0,1,1,0
+H080,hazardous,small_electronics,0,1,1,Web (Wikimedia Commons),cardboard,0.497842,ok,96,recycling,hazardous,0,1,0.01704,1.021,0,9.55e-05,1,hazardous,1.03804,9.55e-05,1,hazardous,1.03804,9.55e-05,0,1,1,1
+H081,hazardous,paint_cans,0,1,1,Web (Wikimedia Commons),foam_cup,0.854556,ok,85,landfill,hazardous,0,1,0.01127,1.121,0,0.0001443,1,hazardous,1.13227,0.0001443,0,landfill,0.01127,0,0,1,1,0
+H082,hazardous,paint_cans,0,1,0,Web (Wikimedia Commons),aluminum_can,0.911263,ok,88,recycling,hazardous,0,1,0.01579,1.319,0,0.0001344,1,hazardous,1.33479,0.0001344,0,recycling,0.01579,0,0,1,1,0
+H083,hazardous,paint_cans,0,1,1,Web (Wikimedia Commons),aluminum_can,0.856408,ok,72,recycling,hazardous,0,1,0.01195,1.637,0,0.0001821,1,hazardous,1.64895,0.0001821,0,recycling,0.01195,0,0,1,1,0
+H084,hazardous,paint_cans,0,1,1,Web (Wikimedia Commons),chip_bag,0.649378,ok,82,landfill,hazardous,0,1,0.01687,0.997,0,0.0001565,1,hazardous,1.01387,0.0001565,1,hazardous,1.01387,0.0001565,0,1,1,1
+H085,hazardous,paint_cans,0,1,1,Web (Wikimedia Commons),light_bulb,0.669916,ok,92,hazardous,hazardous,0,1,0.01385,0.776,0,0.0001284,1,hazardous,0.78985,0.0001284,1,hazardous,0.78985,0.0001284,1,1,1,1
+H086,hazardous,paint_cans,0,1,0,Web (Wikimedia Commons),battery,0.83901,ok,55,hazardous,hazardous,0,1,0.01077,1.706,0,0.0002429,1,hazardous,1.71677,0.0002429,0,hazardous,0.01077,0,1,1,1,1
+H087,hazardous,paint_cans,0,1,0,Web (Wikimedia Commons),battery,0.622586,ok,82,hazardous,hazardous,0,1,0.0172,1.478,0,0.0001559,1,hazardous,1.4952,0.0001559,1,hazardous,1.4952,0.0001559,1,1,1,1
+H088,hazardous,paint_cans,0,1,1,Web (Wikimedia Commons),aluminum_can,0.994378,ok,72,recycling,hazardous,0,1,0.01234,1.035,0,0.0001635,0,recycling,0.01234,0,0,recycling,0.01234,0,0,1,0,0
+H089,hazardous,chemical_bottles,0,0,0,Web (Wikimedia Commons),battery,0.618886,ok,85,hazardous,hazardous,0,1,0.01779,1.434,0,0.0001534,1,hazardous,1.45179,0.0001534,1,hazardous,1.45179,0.0001534,1,1,1,1
+H090,hazardous,chemical_bottles,0,0,1,Web (Wikimedia Commons),plastic_bottle,0.995808,ok,82,recycling,hazardous,0,1,0.01688,1.115,0,0.0001482,0,recycling,0.01688,0,0,recycling,0.01688,0,0,1,0,0
+H091,hazardous,chemical_bottles,0,0,1,Web (Wikimedia Commons),battery,0.99941,ok,93,hazardous,hazardous,0,1,0.01364,1.675,0,0.000141,0,hazardous,0.01364,0,0,hazardous,0.01364,0,1,1,1,1
+H092,hazardous,chemical_bottles,0,0,0,Web (Wikimedia Commons),foam_cup,0.506126,ok,93,landfill,hazardous,0,1,0.01141,0.967,0,0.0001024,1,hazardous,0.97841,0.0001024,1,hazardous,0.97841,0.0001024,0,1,1,1
+H093,hazardous,chemical_bottles,0,0,0,Web (Wikimedia Commons),light_bulb,0.947324,ok,93,hazardous,hazardous,0,1,0.01192,0.808,0,0.000107,1,hazardous,0.81992,0.000107,0,hazardous,0.01192,0,1,1,1,1
+H094,hazardous,chemical_bottles,0,0,1,Web (Wikimedia Commons),plastic_bottle,0.42632,ok,93,recycling,hazardous,0,1,0.01333,0.749,0,0.0001037,1,hazardous,0.76233,0.0001037,1,hazardous,0.76233,0.0001037,0,1,1,1
