@@ -1,0 +1,43 @@
+SETTINGS
+{
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 2048,
+  "longest_side_px": 640,
+  "fingerprint": "0902be27d0f2"
+}
+
+PROMPT (sent after the photo)
+This photo shows an item someone wants to throw away. Decide which bin the main item belongs in, using these rules:
+
+- recycling: paper and cardboard, and containers made of metal, glass or rigid plastic. Treat a dirty container as if it had been emptied and rinsed.
+- compost: food waste, plant and yard waste, and used plain paper products that have no plastic coating.
+- landfill: anything that does not belong in the other bins, including soft plastic packaging and film, foam, plastic-coated paper, and small loose plastic items.
+- hazardous: electronics, batteries, light bulbs of every type, and household chemicals, including the containers they come in.
+
+Pick exactly one bin, even if you are unsure. Also give your confidence that the bin is right, as a whole number from 0 (a pure guess) to 100 (certain).
+
+ANSWER FORMAT
+{
+  "type": "object",
+  "properties": {
+    "bin": {
+      "type": "string",
+      "enum": [
+        "recycling",
+        "compost",
+        "landfill",
+        "hazardous"
+      ]
+    },
+    "confidence": {
+      "type": "integer",
+      "description": "Whole number from 0 to 100"
+    }
+  },
+  "required": [
+    "bin",
+    "confidence"
+  ],
+  "additionalProperties": false
+}
