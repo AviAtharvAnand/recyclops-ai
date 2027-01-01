@@ -1,0 +1,21 @@
+file,true_item,true_bin,v2_item,v2_bin,v2_conf,claude_item,claude_bin,mistake
+hazardous/battery_067.jpg,battery,hazardous,aluminum_can,recycling,1.0,battery,hazardous,wrong bin
+hazardous/battery_071.jpg,battery,hazardous,food_scraps,compost,0.9999,battery,hazardous,wrong bin
+landfill/chip_bag_014.jpg,chip_bag,landfill,paper,recycling,0.9984,chip_bag,landfill,wrong bin
+hazardous/light_bulb_085.jpg,light_bulb,hazardous,plastic_bottle,recycling,0.9977,light_bulb,hazardous,wrong bin
+hazardous/light_bulb_098.jpg,light_bulb,hazardous,aluminum_can,recycling,0.9998,light_bulb,hazardous,wrong bin
+recycling/paper_025.jpg,paper,recycling,chip_bag,landfill,0.9977,paper,recycling,wrong bin
+recycling/paper_026.jpg,paper,recycling,chip_bag,landfill,0.9905,paper,recycling,wrong bin
+recycling/paper_029.jpg,paper,recycling,battery,hazardous,0.9974,paper,recycling,wrong bin
+recycling/paper_035.jpg,paper,recycling,battery,hazardous,0.9992,paper,recycling,wrong bin
+recycling/paper_041.jpg,paper,recycling,tissue,compost,0.9986,paper,recycling,wrong bin
+recycling/paper_042.jpg,paper,recycling,battery,hazardous,0.9989,paper,recycling,wrong bin
+compost/tissue_001.jpg,tissue,compost,paper,recycling,0.9997,tissue,compost,wrong bin
+compost/tissue_005.jpg,tissue,compost,paper,recycling,0.994,tissue,compost,wrong bin
+compost/tissue_006.jpg,tissue,compost,paper,recycling,0.9979,tissue,compost,wrong bin
+compost/tissue_007.jpg,tissue,compost,paper,recycling,0.9948,tissue,compost,wrong bin
+compost/tissue_010.jpg,tissue,compost,paper,recycling,0.999,tissue,compost,wrong bin
+compost/tissue_031.jpg,tissue,compost,paper,recycling,1.0,tissue,compost,wrong bin
+recycling/cardboard_022.jpg,cardboard,recycling,paper,recycling,0.9999,cardboard,recycling,"wrong item, right bin"
+recycling/cardboard_023.jpg,cardboard,recycling,paper,recycling,0.9968,cardboard,recycling,"wrong item, right bin"
+recycling/cardboard_036.jpg,cardboard,recycling,paper,recycling,1.0,cardboard,recycling,"wrong item, right bin"

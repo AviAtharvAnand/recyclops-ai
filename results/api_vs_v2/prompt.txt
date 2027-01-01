@@ -1,0 +1,57 @@
+SETTINGS
+{
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "max_tokens": 2048,
+  "longest_side_px": 640,
+  "fingerprint": "61c5c15a0551"
+}
+
+PROMPT (sent after the photo)
+This photo shows an item someone wants to throw away. Decide which one of these classes fits the main item best:
+
+- plastic_bottle: a plastic bottle or jug, such as for water, soda or soap
+- aluminum_can: a metal drink or food can
+- paper: paper, such as sheets, newspaper, magazines, envelopes or paper bags
+- cardboard: cardboard, such as shipping boxes, cereal boxes or cartons
+- food_scraps: leftover or spoiled food, peels, cores, bones or other food waste
+- tissue: a used or crumpled tissue, napkin or paper towel
+- chip_bag: a chip bag, candy wrapper or similar crinkly snack packaging
+- foam_cup: a foam (Styrofoam) cup or foam food container
+- battery: a battery of any size or type
+- light_bulb: a light bulb or light tube of any type
+- empty: no trash item is visible, only an empty surface or background
+
+Pick exactly one class, even if you are unsure. Also give your confidence that the class is right, as a whole number from 0 (a pure guess) to 100 (certain).
+
+ANSWER FORMAT
+{
+  "type": "object",
+  "properties": {
+    "item": {
+      "type": "string",
+      "enum": [
+        "plastic_bottle",
+        "aluminum_can",
+        "paper",
+        "cardboard",
+        "food_scraps",
+        "tissue",
+        "chip_bag",
+        "foam_cup",
+        "battery",
+        "light_bulb",
+        "empty"
+      ]
+    },
+    "confidence": {
+      "type": "integer",
+      "description": "Whole number from 0 to 100"
+    }
+  },
+  "required": [
+    "item",
+    "confidence"
+  ],
+  "additionalProperties": false
+}

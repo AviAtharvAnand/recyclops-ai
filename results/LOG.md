@@ -71,3 +71,12 @@ No photo has been tested with v2 or Claude yet.
 - Right bin: v2 65.6%, Claude 91.7%, 99% hybrid (main) 88.3%, 80% hybrid 80.5%.
 - Looked at the 29 photos Claude got wrong. No labels, prompt or rules were changed.
 - Details: `real400/summary.md`
+
+## 2027-01-01: Raspberry Pi version (`pi/`), new prompt NOT TESTED YET
+
+- Wrote a program for the Pi: Claude Haiku picks the bin, v2 is the backup, the LED shows it. Same model, effort, photo size and answer format as the 349-photo test.
+- **The prompt is a new version (`pi/claude_prompt.txt`) and has not been tested on a photo set.** The scores from the 349-photo test belong to the old prompt (`real400/prompt.txt`), not to this one.
+- Changes: "pressurized spray cans" added to hazardous, and a fifth answer, "nothing". Because of the fifth answer, the last paragraph now says "answer" instead of "bin".
+- "Pressurized spray cans" was added after seeing the results, so the 349 photos can't be used as a fair test of this prompt.
+- Tested on the PC with pretend parts. Then 3 real calls with old photos (a bottle, a spray can, an empty surface): all as expected, $0.000323 in total. This only checks that the code works.
+- Not run on the real Pi yet.

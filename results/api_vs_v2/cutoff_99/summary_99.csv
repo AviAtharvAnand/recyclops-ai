@@ -1,0 +1,147 @@
+section,measure,method,value,count,out_of,low_95,high_95
+overall,right bin,v2 alone,86.9%,695,800,84.4%,89.0%
+by item,plastic_bottle: right bin,v2 alone,96.0%,48,50,86.5%,98.9%
+by item,aluminum_can: right bin,v2 alone,98.0%,49,50,89.5%,99.6%
+by item,paper: right bin,v2 alone,62.0%,31,50,48.2%,74.1%
+by item,cardboard: right bin,v2 alone,78.0%,39,50,64.8%,87.2%
+by item,food_scraps: right bin,v2 alone,95.2%,158,166,90.8%,97.5%
+by item,tissue: right bin,v2 alone,50.0%,17,34,34.1%,65.9%
+by item,chip_bag: right bin,v2 alone,97.7%,168,172,94.2%,99.1%
+by item,foam_cup: right bin,v2 alone,78.6%,22,28,60.5%,89.8%
+by item,battery: right bin,v2 alone,76.0%,76,100,66.8%,83.3%
+by item,light_bulb: right bin,v2 alone,87.0%,87,100,79.0%,92.2%
+overall,right item,v2 alone,85.2%,682,800,82.6%,87.5%
+by item,plastic_bottle: right item,v2 alone,96.0%,48,50,86.5%,98.9%
+by item,aluminum_can: right item,v2 alone,98.0%,49,50,89.5%,99.6%
+by item,paper: right item,v2 alone,60.0%,30,50,46.2%,72.4%
+by item,cardboard: right item,v2 alone,62.0%,31,50,48.2%,74.1%
+by item,food_scraps: right item,v2 alone,94.6%,157,166,90.0%,97.1%
+by item,tissue: right item,v2 alone,50.0%,17,34,34.1%,65.9%
+by item,chip_bag: right item,v2 alone,97.7%,168,172,94.2%,99.1%
+by item,foam_cup: right item,v2 alone,75.0%,21,28,56.6%,87.3%
+by item,battery: right item,v2 alone,75.0%,75,100,65.7%,82.5%
+by item,light_bulb: right item,v2 alone,86.0%,86,100,77.9%,91.5%
+safety,batteries and bulbs in a wrong bin,v2 alone,18.5%,37,200,13.7%,24.5%
+safety,batteries and bulbs in landfill,v2 alone,0.5%,1,200,0.1%,2.8%
+safety,normal items in hazardous,v2 alone,1.8%,11,600,1.0%,3.3%
+speed,average seconds per photo,v2 alone,0.0060,,,,
+speed,median seconds per photo,v2 alone,0.0060,,,,
+speed,slowest seconds per photo,v2 alone,0.0147,,,,
+cost,photos sent to Claude,v2 alone,0,,800,,
+cost,API dollars for 800 photos,v2 alone,0.0000,,,,
+overall,right bin,hybrid 80% (main result),91.8%,734,800,89.6%,93.5%
+by item,plastic_bottle: right bin,hybrid 80% (main result),100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right bin,hybrid 80% (main result),100.0%,50,50,92.9%,100.0%
+by item,paper: right bin,hybrid 80% (main result),74.0%,37,50,60.4%,84.1%
+by item,cardboard: right bin,hybrid 80% (main result),84.0%,42,50,71.5%,91.7%
+by item,food_scraps: right bin,hybrid 80% (main result),97.6%,162,166,94.0%,99.1%
+by item,tissue: right bin,hybrid 80% (main result),55.9%,19,34,39.5%,71.1%
+by item,chip_bag: right bin,hybrid 80% (main result),98.3%,169,172,95.0%,99.4%
+by item,foam_cup: right bin,hybrid 80% (main result),78.6%,22,28,60.5%,89.8%
+by item,battery: right bin,hybrid 80% (main result),88.0%,88,100,80.2%,93.0%
+by item,light_bulb: right bin,hybrid 80% (main result),95.0%,95,100,88.8%,97.8%
+overall,right item,hybrid 80% (main result),90.9%,727,800,88.7%,92.7%
+by item,plastic_bottle: right item,hybrid 80% (main result),100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right item,hybrid 80% (main result),100.0%,50,50,92.9%,100.0%
+by item,paper: right item,hybrid 80% (main result),72.0%,36,50,58.3%,82.5%
+by item,cardboard: right item,hybrid 80% (main result),74.0%,37,50,60.4%,84.1%
+by item,food_scraps: right item,hybrid 80% (main result),97.6%,162,166,94.0%,99.1%
+by item,tissue: right item,hybrid 80% (main result),55.9%,19,34,39.5%,71.1%
+by item,chip_bag: right item,hybrid 80% (main result),98.3%,169,172,95.0%,99.4%
+by item,foam_cup: right item,hybrid 80% (main result),78.6%,22,28,60.5%,89.8%
+by item,battery: right item,hybrid 80% (main result),87.0%,87,100,79.0%,92.2%
+by item,light_bulb: right item,hybrid 80% (main result),95.0%,95,100,88.8%,97.8%
+safety,batteries and bulbs in a wrong bin,hybrid 80% (main result),8.5%,17,200,5.4%,13.2%
+safety,batteries and bulbs in landfill,hybrid 80% (main result),0.0%,0,200,0.0%,1.9%
+safety,normal items in hazardous,hybrid 80% (main result),0.8%,5,600,0.4%,1.9%
+speed,average seconds per photo,hybrid 80% (main result),0.1096,,,,
+speed,median seconds per photo,hybrid 80% (main result),0.0061,,,,
+speed,slowest seconds per photo,hybrid 80% (main result),1.9904,,,,
+cost,photos sent to Claude,hybrid 80% (main result),96,,800,,
+cost,API dollars for 800 photos,hybrid 80% (main result),0.0123,,,,
+overall,right bin,hybrid 99% (exploratory),96.4%,771,800,94.8%,97.5%
+by item,plastic_bottle: right bin,hybrid 99% (exploratory),100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right bin,hybrid 99% (exploratory),100.0%,50,50,92.9%,100.0%
+by item,paper: right bin,hybrid 99% (exploratory),86.0%,43,50,73.8%,93.0%
+by item,cardboard: right bin,hybrid 99% (exploratory),98.0%,49,50,89.5%,99.6%
+by item,food_scraps: right bin,hybrid 99% (exploratory),97.0%,161,166,93.1%,98.7%
+by item,tissue: right bin,hybrid 99% (exploratory),73.5%,25,34,56.9%,85.4%
+by item,chip_bag: right bin,hybrid 99% (exploratory),98.8%,170,172,95.9%,99.7%
+by item,foam_cup: right bin,hybrid 99% (exploratory),96.4%,27,28,82.3%,99.4%
+by item,battery: right bin,hybrid 99% (exploratory),98.0%,98,100,93.0%,99.4%
+by item,light_bulb: right bin,hybrid 99% (exploratory),98.0%,98,100,93.0%,99.4%
+overall,right item,hybrid 99% (exploratory),96.0%,768,800,94.4%,97.2%
+by item,plastic_bottle: right item,hybrid 99% (exploratory),100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right item,hybrid 99% (exploratory),100.0%,50,50,92.9%,100.0%
+by item,paper: right item,hybrid 99% (exploratory),86.0%,43,50,73.8%,93.0%
+by item,cardboard: right item,hybrid 99% (exploratory),92.0%,46,50,81.2%,96.8%
+by item,food_scraps: right item,hybrid 99% (exploratory),97.0%,161,166,93.1%,98.7%
+by item,tissue: right item,hybrid 99% (exploratory),73.5%,25,34,56.9%,85.4%
+by item,chip_bag: right item,hybrid 99% (exploratory),98.8%,170,172,95.9%,99.7%
+by item,foam_cup: right item,hybrid 99% (exploratory),96.4%,27,28,82.3%,99.4%
+by item,battery: right item,hybrid 99% (exploratory),98.0%,98,100,93.0%,99.4%
+by item,light_bulb: right item,hybrid 99% (exploratory),98.0%,98,100,93.0%,99.4%
+safety,batteries and bulbs in a wrong bin,hybrid 99% (exploratory),2.0%,4,200,0.8%,5.0%
+safety,batteries and bulbs in landfill,hybrid 99% (exploratory),0.0%,0,200,0.0%,1.9%
+safety,normal items in hazardous,hybrid 99% (exploratory),0.5%,3,600,0.2%,1.5%
+speed,average seconds per photo,hybrid 99% (exploratory),0.2932,,,,
+speed,median seconds per photo,hybrid 99% (exploratory),0.0067,,,,
+speed,slowest seconds per photo,hybrid 99% (exploratory),2.1250,,,,
+cost,photos sent to Claude,hybrid 99% (exploratory),275,,800,,
+cost,API dollars for 800 photos,hybrid 99% (exploratory),0.0354,,,,
+overall,right bin,Claude alone,97.8%,782,800,96.5%,98.6%
+by item,plastic_bottle: right bin,Claude alone,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right bin,Claude alone,100.0%,50,50,92.9%,100.0%
+by item,paper: right bin,Claude alone,94.0%,47,50,83.8%,97.9%
+by item,cardboard: right bin,Claude alone,98.0%,49,50,89.5%,99.6%
+by item,food_scraps: right bin,Claude alone,94.6%,157,166,90.0%,97.1%
+by item,tissue: right bin,Claude alone,91.2%,31,34,77.0%,97.0%
+by item,chip_bag: right bin,Claude alone,99.4%,171,172,96.8%,99.9%
+by item,foam_cup: right bin,Claude alone,96.4%,27,28,82.3%,99.4%
+by item,battery: right bin,Claude alone,100.0%,100,100,96.3%,100.0%
+by item,light_bulb: right bin,Claude alone,100.0%,100,100,96.3%,100.0%
+overall,right item,Claude alone,97.6%,781,800,96.3%,98.5%
+by item,plastic_bottle: right item,Claude alone,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right item,Claude alone,100.0%,50,50,92.9%,100.0%
+by item,paper: right item,Claude alone,94.0%,47,50,83.8%,97.9%
+by item,cardboard: right item,Claude alone,96.0%,48,50,86.5%,98.9%
+by item,food_scraps: right item,Claude alone,94.6%,157,166,90.0%,97.1%
+by item,tissue: right item,Claude alone,91.2%,31,34,77.0%,97.0%
+by item,chip_bag: right item,Claude alone,99.4%,171,172,96.8%,99.9%
+by item,foam_cup: right item,Claude alone,96.4%,27,28,82.3%,99.4%
+by item,battery: right item,Claude alone,100.0%,100,100,96.3%,100.0%
+by item,light_bulb: right item,Claude alone,100.0%,100,100,96.3%,100.0%
+safety,batteries and bulbs in a wrong bin,Claude alone,0.0%,0,200,0.0%,1.9%
+safety,batteries and bulbs in landfill,Claude alone,0.0%,0,200,0.0%,1.9%
+safety,normal items in hazardous,Claude alone,0.0%,0,600,0.0%,0.6%
+speed,average seconds per photo,Claude alone,0.7891,,,,
+speed,median seconds per photo,Claude alone,0.6760,,,,
+speed,slowest seconds per photo,Claude alone,2.7420,,,,
+cost,photos sent to Claude,Claude alone,800,,800,,
+cost,API dollars for 800 photos,Claude alone,0.0970,,,,
+99% hybrid,bin: fixed by Claude,hybrid 99% (exploratory),83,83,275,,
+99% hybrid,bin: made worse by Claude,hybrid 99% (exploratory),7,7,275,,
+99% hybrid,bin: right both ways,hybrid 99% (exploratory),180,180,275,,
+99% hybrid,bin: wrong both ways,hybrid 99% (exploratory),5,5,275,,
+99% hybrid,item: fixed by Claude,hybrid 99% (exploratory),93,93,275,,
+99% hybrid,item: made worse by Claude,hybrid 99% (exploratory),7,7,275,,
+99% hybrid,item: right both ways,hybrid 99% (exploratory),170,170,275,,
+99% hybrid,item: wrong both ways,hybrid 99% (exploratory),5,5,275,,
+McNemar (exploratory),right bin: change in points,v2 alone vs hybrid 99% (exploratory),+9.5,,800,+7.4,+11.8
+McNemar (exploratory),right bin: only first right / only second right,v2 alone vs hybrid 99% (exploratory),7 / 83,,,,
+McNemar (exploratory),right bin: p,v2 alone vs hybrid 99% (exploratory),1.3e-17,,,,
+McNemar (exploratory),right bin: change in points,Claude alone vs hybrid 99% (exploratory),-1.4,,800,-2.6,-0.2
+McNemar (exploratory),right bin: only first right / only second right,Claude alone vs hybrid 99% (exploratory),17 / 6,,,,
+McNemar (exploratory),right bin: p,Claude alone vs hybrid 99% (exploratory),0.035,,,,
+McNemar (exploratory),right bin: change in points,hybrid 80% (main result) vs hybrid 99% (exploratory),+4.6,,800,+3.0,+6.2
+McNemar (exploratory),right bin: only first right / only second right,hybrid 80% (main result) vs hybrid 99% (exploratory),4 / 41,,,,
+McNemar (exploratory),right bin: p,hybrid 80% (main result) vs hybrid 99% (exploratory),9.3e-09,,,,
+McNemar (exploratory),right item: change in points,v2 alone vs hybrid 99% (exploratory),+10.8,,800,+8.5,+13.1
+McNemar (exploratory),right item: only first right / only second right,v2 alone vs hybrid 99% (exploratory),7 / 93,,,,
+McNemar (exploratory),right item: p,v2 alone vs hybrid 99% (exploratory),2.7e-20,,,,
+McNemar (exploratory),right item: change in points,Claude alone vs hybrid 99% (exploratory),-1.6,,800,-2.9,-0.4
+McNemar (exploratory),right item: only first right / only second right,Claude alone vs hybrid 99% (exploratory),20 / 7,,,,
+McNemar (exploratory),right item: p,Claude alone vs hybrid 99% (exploratory),0.019,,,,
+McNemar (exploratory),right item: change in points,hybrid 80% (main result) vs hybrid 99% (exploratory),+5.1,,800,+3.5,+6.9
+McNemar (exploratory),right item: only first right / only second right,hybrid 80% (main result) vs hybrid 99% (exploratory),4 / 45,,,,
+McNemar (exploratory),right item: p,hybrid 80% (main result) vs hybrid 99% (exploratory),8.2e-10,,,,

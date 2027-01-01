@@ -1,0 +1,9 @@
+This photo shows an item someone wants to throw away. Decide which bin the main item belongs in, using these rules:
+
+- recycling: paper and cardboard, and containers made of metal, glass or rigid plastic. Treat a dirty container as if it had been emptied and rinsed.
+- compost: food waste, plant and yard waste, and used plain paper products that have no plastic coating.
+- landfill: anything that does not belong in the other bins, including soft plastic packaging and film, foam, plastic-coated paper, and small loose plastic items.
+- hazardous: electronics, batteries, light bulbs of every type, pressurized spray cans, and household chemicals, including the containers they come in.
+- nothing: there is no item in the photo, only an empty surface or background.
+
+Pick exactly one answer, even if you are unsure. Also give your confidence that the answer is right, as a whole number from 0 (a pure guess) to 100 (certain).

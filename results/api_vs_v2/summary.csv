@@ -1,0 +1,139 @@
+section,measure,method,value,count,out_of,low_95,high_95
+overall,right bin,A: v2,86.9%,695,800,84.4%,89.0%
+overall,right item,A: v2,85.2%,682,800,82.6%,87.5%
+by item,plastic_bottle: right bin,A: v2,96.0%,48,50,86.5%,98.9%
+by item,plastic_bottle: right item,A: v2,96.0%,48,50,86.5%,98.9%
+by item,aluminum_can: right bin,A: v2,98.0%,49,50,89.5%,99.6%
+by item,aluminum_can: right item,A: v2,98.0%,49,50,89.5%,99.6%
+by item,paper: right bin,A: v2,62.0%,31,50,48.2%,74.1%
+by item,paper: right item,A: v2,60.0%,30,50,46.2%,72.4%
+by item,cardboard: right bin,A: v2,78.0%,39,50,64.8%,87.2%
+by item,cardboard: right item,A: v2,62.0%,31,50,48.2%,74.1%
+by item,food_scraps: right bin,A: v2,95.2%,158,166,90.8%,97.5%
+by item,food_scraps: right item,A: v2,94.6%,157,166,90.0%,97.1%
+by item,tissue: right bin,A: v2,50.0%,17,34,34.1%,65.9%
+by item,tissue: right item,A: v2,50.0%,17,34,34.1%,65.9%
+by item,chip_bag: right bin,A: v2,97.7%,168,172,94.2%,99.1%
+by item,chip_bag: right item,A: v2,97.7%,168,172,94.2%,99.1%
+by item,foam_cup: right bin,A: v2,78.6%,22,28,60.5%,89.8%
+by item,foam_cup: right item,A: v2,75.0%,21,28,56.6%,87.3%
+by item,battery: right bin,A: v2,76.0%,76,100,66.8%,83.3%
+by item,battery: right item,A: v2,75.0%,75,100,65.7%,82.5%
+by item,light_bulb: right bin,A: v2,87.0%,87,100,79.0%,92.2%
+by item,light_bulb: right item,A: v2,86.0%,86,100,77.9%,91.5%
+safety,batteries and bulbs in a wrong bin,A: v2,18.5%,37,200,13.7%,24.5%
+safety,batteries and bulbs in landfill,A: v2,0.5%,1,200,0.1%,2.8%
+safety,normal items in hazardous,A: v2,1.8%,11,600,1.0%,3.3%
+overall,right bin,A + landfill rule,81.8%,654,800,78.9%,84.3%
+by item,plastic_bottle: right bin,A + landfill rule,90.0%,45,50,78.6%,95.7%
+by item,aluminum_can: right bin,A + landfill rule,94.0%,47,50,83.8%,97.9%
+by item,paper: right bin,A + landfill rule,52.0%,26,50,38.5%,65.2%
+by item,cardboard: right bin,A + landfill rule,66.0%,33,50,52.2%,77.6%
+by item,food_scraps: right bin,A + landfill rule,87.3%,145,166,81.4%,91.6%
+by item,tissue: right bin,A + landfill rule,38.2%,13,34,23.9%,55.0%
+by item,chip_bag: right bin,A + landfill rule,98.8%,170,172,95.9%,99.7%
+by item,foam_cup: right bin,A + landfill rule,82.1%,23,28,64.4%,92.1%
+by item,battery: right bin,A + landfill rule,71.0%,71,100,61.5%,79.0%
+by item,light_bulb: right bin,A + landfill rule,81.0%,81,100,72.2%,87.5%
+safety,batteries and bulbs in a wrong bin,A + landfill rule,24.0%,48,200,18.6%,30.4%
+safety,batteries and bulbs in landfill,A + landfill rule,15.5%,31,200,11.1%,21.2%
+safety,normal items in hazardous,A + landfill rule,0.8%,5,600,0.4%,1.9%
+overall,right bin,B: Claude,97.8%,782,800,96.5%,98.6%
+overall,right item,B: Claude,97.6%,781,800,96.3%,98.5%
+by item,plastic_bottle: right bin,B: Claude,100.0%,50,50,92.9%,100.0%
+by item,plastic_bottle: right item,B: Claude,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right bin,B: Claude,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right item,B: Claude,100.0%,50,50,92.9%,100.0%
+by item,paper: right bin,B: Claude,94.0%,47,50,83.8%,97.9%
+by item,paper: right item,B: Claude,94.0%,47,50,83.8%,97.9%
+by item,cardboard: right bin,B: Claude,98.0%,49,50,89.5%,99.6%
+by item,cardboard: right item,B: Claude,96.0%,48,50,86.5%,98.9%
+by item,food_scraps: right bin,B: Claude,94.6%,157,166,90.0%,97.1%
+by item,food_scraps: right item,B: Claude,94.6%,157,166,90.0%,97.1%
+by item,tissue: right bin,B: Claude,91.2%,31,34,77.0%,97.0%
+by item,tissue: right item,B: Claude,91.2%,31,34,77.0%,97.0%
+by item,chip_bag: right bin,B: Claude,99.4%,171,172,96.8%,99.9%
+by item,chip_bag: right item,B: Claude,99.4%,171,172,96.8%,99.9%
+by item,foam_cup: right bin,B: Claude,96.4%,27,28,82.3%,99.4%
+by item,foam_cup: right item,B: Claude,96.4%,27,28,82.3%,99.4%
+by item,battery: right bin,B: Claude,100.0%,100,100,96.3%,100.0%
+by item,battery: right item,B: Claude,100.0%,100,100,96.3%,100.0%
+by item,light_bulb: right bin,B: Claude,100.0%,100,100,96.3%,100.0%
+by item,light_bulb: right item,B: Claude,100.0%,100,100,96.3%,100.0%
+safety,batteries and bulbs in a wrong bin,B: Claude,0.0%,0,200,0.0%,1.9%
+safety,batteries and bulbs in landfill,B: Claude,0.0%,0,200,0.0%,1.9%
+safety,normal items in hazardous,B: Claude,0.0%,0,600,0.0%,0.6%
+overall,right bin,C: hybrid,91.8%,734,800,89.6%,93.5%
+overall,right item,C: hybrid,90.9%,727,800,88.7%,92.7%
+by item,plastic_bottle: right bin,C: hybrid,100.0%,50,50,92.9%,100.0%
+by item,plastic_bottle: right item,C: hybrid,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right bin,C: hybrid,100.0%,50,50,92.9%,100.0%
+by item,aluminum_can: right item,C: hybrid,100.0%,50,50,92.9%,100.0%
+by item,paper: right bin,C: hybrid,74.0%,37,50,60.4%,84.1%
+by item,paper: right item,C: hybrid,72.0%,36,50,58.3%,82.5%
+by item,cardboard: right bin,C: hybrid,84.0%,42,50,71.5%,91.7%
+by item,cardboard: right item,C: hybrid,74.0%,37,50,60.4%,84.1%
+by item,food_scraps: right bin,C: hybrid,97.6%,162,166,94.0%,99.1%
+by item,food_scraps: right item,C: hybrid,97.6%,162,166,94.0%,99.1%
+by item,tissue: right bin,C: hybrid,55.9%,19,34,39.5%,71.1%
+by item,tissue: right item,C: hybrid,55.9%,19,34,39.5%,71.1%
+by item,chip_bag: right bin,C: hybrid,98.3%,169,172,95.0%,99.4%
+by item,chip_bag: right item,C: hybrid,98.3%,169,172,95.0%,99.4%
+by item,foam_cup: right bin,C: hybrid,78.6%,22,28,60.5%,89.8%
+by item,foam_cup: right item,C: hybrid,78.6%,22,28,60.5%,89.8%
+by item,battery: right bin,C: hybrid,88.0%,88,100,80.2%,93.0%
+by item,battery: right item,C: hybrid,87.0%,87,100,79.0%,92.2%
+by item,light_bulb: right bin,C: hybrid,95.0%,95,100,88.8%,97.8%
+by item,light_bulb: right item,C: hybrid,95.0%,95,100,88.8%,97.8%
+safety,batteries and bulbs in a wrong bin,C: hybrid,8.5%,17,200,5.4%,13.2%
+safety,batteries and bulbs in landfill,C: hybrid,0.0%,0,200,0.0%,1.9%
+safety,normal items in hazardous,C: hybrid,0.8%,5,600,0.4%,1.9%
+speed,median seconds per photo,A: v2,0.0060,,,,
+speed,"slowest photo, seconds",A: v2,0.0147,,,,
+cost,"total API cost, dollars",A: v2,0.0000,,,,
+speed,median seconds per photo,B: Claude,0.6760,,,,
+speed,"slowest photo, seconds",B: Claude,2.7420,,,,
+cost,"total API cost, dollars",B: Claude,0.0970,,,,
+speed,median seconds per photo,C: hybrid,0.0061,,,,
+speed,"slowest photo, seconds",C: hybrid,1.9904,,,,
+cost,"total API cost, dollars",C: hybrid,0.0123,,,,
+Claude answers,status: ok,B: Claude,800,,,,
+Claude answers,retries,B: Claude,0,,,,
+hybrid,bin: fixed by Claude,C: hybrid,42,,96,,
+hybrid,bin: made worse by Claude,C: hybrid,3,,96,,
+hybrid,bin: right both ways,C: hybrid,48,,96,,
+hybrid,bin: wrong both ways,C: hybrid,3,,96,,
+hybrid,item: fixed by Claude,C: hybrid,48,,96,,
+hybrid,item: made worse by Claude,C: hybrid,3,,96,,
+hybrid,item: right both ways,C: hybrid,42,,96,,
+hybrid,item: wrong both ways,C: hybrid,3,,96,,
+hybrid,photos sent to Claude,C: hybrid,96,96,800,,
+main test,right bin: change in points,A: v2 vs B: Claude,+10.9,,800,+8.5,+13.4
+main test,right bin: McNemar p,A: v2 vs B: Claude,8.5e-18,,,,
+main test,right bin: only first right / only second right,A: v2 vs B: Claude,13 / 100,,,,
+main test,right bin: change in points,A: v2 vs C: hybrid,+4.9,,800,+3.4,+6.5
+main test,right bin: McNemar p,A: v2 vs C: hybrid,8.7e-10,,,,
+main test,right bin: only first right / only second right,A: v2 vs C: hybrid,3 / 42,,,,
+extra test,right bin: change in points,B: Claude vs C: hybrid,-6.0,,800,-8.0,-4.1
+extra test,right bin: McNemar p,B: Claude vs C: hybrid,2.4e-09,,,,
+extra test,right bin: only first right / only second right,B: Claude vs C: hybrid,58 / 10,,,,
+extra test,right bin: change in points,A: v2 vs A + landfill rule,-5.1,,800,-6.8,-3.5
+extra test,right bin: McNemar p,A: v2 vs A + landfill rule,2.5e-10,,,,
+extra test,right bin: only first right / only second right,A: v2 vs A + landfill rule,44 / 3,,,,
+main test,right item: change in points,A: v2 vs B: Claude,+12.4,,800,+9.9,+15.0
+main test,right item: McNemar p,A: v2 vs B: Claude,2.1e-20,,,,
+main test,right item: only first right / only second right,A: v2 vs B: Claude,14 / 113,,,,
+main test,right item: change in points,A: v2 vs C: hybrid,+5.6,,800,+4.0,+7.4
+main test,right item: McNemar p,A: v2 vs C: hybrid,2e-11,,,,
+main test,right item: only first right / only second right,A: v2 vs C: hybrid,3 / 48,,,,
+extra test,right item: change in points,B: Claude vs C: hybrid,-6.8,,800,-8.9,-4.8
+extra test,right item: McNemar p,B: Claude vs C: hybrid,1.8e-10,,,,
+extra test,right item: only first right / only second right,B: Claude vs C: hybrid,65 / 11,,,,
+EXPLORATORY cutoffs,"right bin, cutoff 50% (18 photos sent)",hybrid,88.1%,705,800,85.7%,90.2%
+EXPLORATORY cutoffs,"right bin, cutoff 60% (44 photos sent)",hybrid,89.9%,719,800,87.6%,91.8%
+EXPLORATORY cutoffs,"right bin, cutoff 70% (66 photos sent)",hybrid,90.6%,725,800,88.4%,92.5%
+EXPLORATORY cutoffs,"right bin, cutoff 75% (81 photos sent)",hybrid,90.9%,727,800,88.7%,92.7%
+EXPLORATORY cutoffs,"right bin, cutoff 85% (111 photos sent)",hybrid,92.8%,742,800,90.7%,94.3%
+EXPLORATORY cutoffs,"right bin, cutoff 90% (136 photos sent)",hybrid,93.4%,747,800,91.4%,94.9%
+EXPLORATORY cutoffs,"right bin, cutoff 95% (171 photos sent)",hybrid,94.6%,757,800,92.8%,96.0%
+EXPLORATORY cutoffs,"right bin, cutoff 99% (275 photos sent)",hybrid,96.4%,771,800,94.8%,97.5%
